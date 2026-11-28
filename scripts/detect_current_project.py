@@ -58,6 +58,10 @@ PROJECTS = {
 # JOCKY is intentionally excluded: it is private and belongs to another owner.
 # A profile-repository GITHUB_TOKEN cannot read another user's private repository.
 
+DISPLAY_DESCRIPTIONS = {
+    "BlaZe08-Dev/flakeprint-frontend": "React 19 + TypeScript frontend for Flakeprint, with a landing page, CI dashboard, project views and an interactive GitHub Actions quickstart.",
+}
+
 DISPLAY_NAMES = {
     "BlaZe08-Dev/MiniCloud": "MiniCloud",
     "BlaZe08-Dev/Harmoniq": "Harmoniq",
@@ -76,39 +80,44 @@ DISPLAY_NAMES = {
 }
 
 def extract_readme_summary(markdown):
-    """Extract a compact, human-readable project summary from a repository README."""
+    """Extract the first meaningful prose paragraph from a repository README."""
     if not markdown:
         return ""
-    lines = markdown.splitlines()
+    paragraphs = []
+    current = []
     in_code = False
-    candidates = []
-    for raw in lines:
+    for raw in markdown.splitlines():
         line = raw.strip()
         if line.startswith("```"):
             in_code = not in_code
             continue
-        if in_code or not line:
+        if in_code:
+            continue
+        if not line:
+            if current:
+                paragraphs.append(" ".join(current))
+                current = []
             continue
         if line.startswith("#") or line.startswith(">") or line.startswith("|"):
             continue
-        if line.startswith("🔗") or "Live site:" in line or "Live demo:" in line:
-            continue
         if line.startswith("![") or line.startswith("<") or line.startswith("---"):
             continue
-        if re.match(r"^[-*+]\s+\[!\[", line):
+        if line.startswith("🔗") or "Live site:" in line or "Live demo:" in line:
             continue
-        line = re.sub(r"!\[[^]]*\]\([^)]*\)", "", line)
-        line = re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", line)
-        line = re.sub(r"`([^`]*)`", r"\1", line)
+        if re.match(r"^[-*+]\\s+\\[!\\[", line):
+            continue
+        line = re.sub(r"!\\[[^]]*\\]\\([^)]*\\)", "", line)
+        line = re.sub(r"\\[([^]]+)\\]\\([^)]*\\)", r"\\1", line)
+        line = re.sub(r"`([^`]*)`", r"\\1", line)
         line = re.sub(r"<[^>]+>", "", line)
         line = re.sub(r"[*_~]", "", line)
-        line = re.sub(r"\s+", " ", line).strip(" -•")
-        if len(line) < 45:
-            continue
-        candidates.append(line)
-        if len(candidates) == 2:
-            break
-    summary = " ".join(candidates)
+        line = re.sub(r"\\s+", " ", line).strip(" -•")
+        if line:
+            current.append(line)
+    if current:
+        paragraphs.append(" ".join(current))
+
+    summary = next((p for p in paragraphs if len(p) >= 45), "")
     if len(summary) > 200:
         summary = summary[:197].rsplit(" ", 1)[0] + "..."
     return summary
@@ -153,7 +162,7 @@ def discover_repositories():
             kind = "PERSONAL" if owner_login.lower() == USERNAME.lower() else "COLLABORATIVE"
             name = repo.get("name") or full_name
             display_name = DISPLAY_NAMES.get(full_name, name)
-            fallback = repo.get("description") or ""
+            fallback = DISPLAY_DESCRIPTIONS.get(full_name) or repo.get("description") or ""
             summary = read_repository_summary(full_name, fallback)
             discovered.append({
                 "key": display_name, "name": display_name, "full_name": full_name,
