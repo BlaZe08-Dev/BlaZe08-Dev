@@ -142,13 +142,13 @@ A Linux desktop investigation workspace with a synthetic criminal dataset, retri
 <tr>
 <td width="50%" valign="top">
 
-<strong>05 / BUSINESS AUDITOR</strong>
+<strong>05 / FLAKEPRINT FRONTEND</strong>
 
-<sub>DOCUMENT AI · FINANCIAL RECONCILIATION</sub>
+<sub>FRONTEND · COMPANION REPOSITORY</sub>
 
-Extracts typed or scanned financial PDFs into validated ledger rows, then reconciles them with an auditable reasoning trail and anomaly reporting.
+A public companion repository associated with the Flakeprint tooling effort. Its README is not published yet, so implementation details are intentionally not inferred here.
 
-<a href="https://github.com/BlaZe08-Dev/TBA-Business-Auditor">SOURCE ↗</a>
+<a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">SOURCE ↗</a>
 
 </td>
 <td width="50%" valign="top">
