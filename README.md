@@ -84,15 +84,9 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 ## ⌘ 02 — PROJECT FIELDNOTES
 
-A selection of individual and collaborative work. Team projects are labelled as collaborative; repository ownership does not imply sole authorship.
+A few builds worth exploring. The complete public repository inventory is generated below.
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-dashboard.svg" width="100%" alt="Animated portfolio dashboard highlighting MiniCloud, Harmoniq and collaborative engineering projects" />
-
-</div>
-
-### ↳ 01 / INDEPENDENT BUILDS
+### ↳ INDEPENDENT BUILDS
 
 <table>
 <tr>
@@ -100,117 +94,159 @@ A selection of individual and collaborative work. Team projects are labelled as 
 
 <strong>01 / MINICLOUD</strong>
 
-<sub>GO · DISTRIBUTED SYSTEMS</sub>
+<sub>GO · DISTRIBUTED SYSTEMS · POSTGRESQL</sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/minicloud.svg" width="100%" height="76" alt="Animated MiniCloud illustration showing CLI submission, coordinator dispatch, worker pool and PostgreSQL storage" />
+<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/minicloud.svg" width="100%" height="76" alt="Animated MiniCloud job dispatch and worker execution" />
 
-A distributed job-execution platform built to explore coordinator/worker orchestration, durable job state, dispatch policies and failure handling.
+A distributed job-execution platform built around coordinator/worker orchestration, durable state, leases, retries and failure handling.
 
 <a href="https://github.com/BlaZe08-Dev/MiniCloud">SOURCE ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-<strong>02 / HARMONIQ</strong>
+<strong>02 / VISTA.JS</strong>
 
-<sub>PYTHON · FLASK · JAVASCRIPT · JAMENDO API</sub>
+<sub>REACT 19 · RSC · FRAMEWORK ENGINEERING · RUST</sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/harmoniq.svg" width="100%" height="76" alt="Animated Harmoniq music player with album art, equalizer and playback timeline" />
+A React framework with App Router conventions, Server Components, standalone output and a dual-engine architecture: webpack-backed default and Rust-backed Flashpack.
 
-A music discovery and playback web app with search, queue and playlist workflows, playback controls, recently played tracks and a responsive listening interface.
+<a href="https://github.com/BlaZe08-Dev/vista">SOURCE ↗</a> · <a href="https://vista-js.vercel.app">WEBSITE ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>03 / MIGRATIONX</strong>
+
+<sub>RUST · POSTGRESQL · MIGRATION SAFETY</sub>
+
+An early-stage migration-risk analysis system combining PostgreSQL AST inspection with disposable-database simulation and typed evidence contracts.
+
+<a href="https://github.com/BlaZe08-Dev/MigrationX">SOURCE ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<strong>04 / CRIMEINTEL</strong>
+
+<sub>FLUTTER · LOCAL AI · GRAPH ANALYSIS</sub>
+
+A Linux desktop investigation workspace with a synthetic criminal dataset, retrieval-grounded assistant, derived relationship graph and tamper-evident audit log.
+
+<a href="https://github.com/BlaZe08-Dev/Crime-Intel">SOURCE ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>05 / BUSINESS AUDITOR</strong>
+
+<sub>DOCUMENT AI · FINANCIAL RECONCILIATION</sub>
+
+Extracts typed or scanned financial PDFs into validated ledger rows, then reconciles them with an auditable reasoning trail and anomaly reporting.
+
+<a href="https://github.com/BlaZe08-Dev/TBA-Business-Auditor">SOURCE ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<strong>06 / SMART EXPENSE ANALYZER</strong>
+
+<sub>REACT · FASTAPI · PDF EXTRACTION · ML</sub>
+
+Turns bank-statement PDFs into categorized transactions, editable spending categories and visual expense insights.
+
+<a href="https://github.com/BlaZe08-Dev/Smart-AI-expense-Categorizer">SOURCE ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>07 / HARMONIQ</strong>
+
+<sub>FLASK · JAVASCRIPT · JAMENDO API</sub>
+
+A music discovery and playback app with search, queues, playlists and a responsive listening interface.
+
+<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/harmoniq.svg" width="100%" height="76" alt="Animated Harmoniq player with equalizer and playback timeline" />
 
 <a href="https://github.com/BlaZe08-Dev/Harmoniq">SOURCE ↗</a> · <a href="https://harmoniq-yvun.onrender.com">LIVE DEMO ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<strong>08 / WEB EXPERIENCES</strong>
+
+<sub>REACT · VITE · RESPONSIVE UI · VERCEL</sub>
+
+Amara is a responsive lounge-and-café concept site; Salon Demo is a reusable, JSON-configured salon website template with WhatsApp enquiries.
+
+<a href="https://github.com/BlaZe08-Dev/cafe-website">AMARA ↗</a> · <a href="https://github.com/BlaZe08-Dev/salon-demo">SALON TEMPLATE ↗</a>
 
 </td>
 </tr>
 </table>
 
-### ↳ 02 / TEAM-ENGINEERED BUILDS
+### ↳ COLLABORATIVE BUILDS
 
-<sub>Built with Raunak and other teammates. Contributions are collaborative, not presented as solo projects.</sub>
+<sub>These repositories are owned by teammates. They are presented as collaborative work, not solo projects.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<strong>03 / KAVACH PAY</strong>
+<strong>09 / FLAKEPRINT</strong>
 
-<sub>NEXT.JS · NODE / HONO · POSTGRESQL · FRAUD RISK</sub>
+<sub>GITHUB ACTIONS · TEST RELIABILITY · DEVELOPER TOOLING</sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/kavach.svg" width="100%" height="76" alt="Animated Kavach Pay UPI request, signal analysis and risk decision illustration" />
+Finds tests that fail and then pass on unchanged code, preserving run-linked evidence across CI attempts.
 
-A simulated UPI-style payment experience with a deterministic fraud-risk engine that explains suspicious payment and collect-request signals in plain language. Hackathon prototype; payment rails and data are synthetic.
+<a href="https://github.com/raunaksahahere/flakeprint">SOURCE ↗</a> · <a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">FRONTEND REPOSITORY ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+<strong>10 / KAVACH PAY</strong>
+
+<sub>NEXT.JS · POSTGRESQL · FRAUD RISK</sub>
+
+A simulated UPI-style payment app with a deterministic risk engine that explains suspicious payment and collect requests.
+
+<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/kavach.svg" width="100%" height="76" alt="Animated Kavach Pay risk decision workflow" />
 
 <a href="https://github.com/raunaksahahere/kavachPay">SOURCE ↗</a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-<strong>04 / WEBTHREATDETECTION</strong>
+<strong>11 / WEBTHREATDETECTION</strong>
 
 <sub>CYBERSECURITY · REACT · PYTHON · WEB3</sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/webthreat.svg" width="100%" height="76" alt="Animated WebThreatDetection evidence scanner and report workflow illustration" />
+Investigates suspicious URLs, messages, emails and QR codes with evidence-grounded findings and an independently verifiable report registry.
 
-An evidence-based investigation tool for suspicious URLs, messages, raw emails and QR codes, with explainable findings and an on-chain report-integrity registry.
+<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/webthreat.svg" width="100%" height="76" alt="Animated WebThreatDetection evidence scanner" />
 
 <a href="https://github.com/raunaksahahere/webThreatDetection">SOURCE ↗</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-<strong>05 / ROGUESIGNAL</strong>
+<strong>12 / LOOPSATELLITE</strong>
 
-<sub>MULTIPLAYER · GAME SYSTEMS · SOCIAL DEDUCTION</sub>
+<sub>EARTH OBSERVATION · TIME SERIES · GEOINT</sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/roguesignal.svg" width="100%" height="76" alt="Animated RogueSignal top-down multiplayer arena with player proximity and task station" />
+Uses deterministic satellite-derived water measurements and seasonal anomaly detection to support evidence-backed wetland monitoring.
 
-A first-person multiplayer social-deduction game concept for 4–10 players, built around roles, tasks, sabotage and proximity-based interaction.
-
-<a href="https://github.com/raunaksahahere/RogueSignal">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>06 / LOOPSPILL</strong>
-
-<sub>REMOTE SENSING · SATELLITE DATA · AIS</sub>
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/loopspill.svg" width="100%" height="76" alt="Animated LoopSpill satellite oil-spill detection, drift trajectory and AIS attribution illustration" />
-
-A satellite-based oil-spill investigation workflow combining radar detection, backward drift modelling and vessel/AIS attribution to estimate likely spill origins.
-
-<a href="https://github.com/raunaksahahere/LoopSpill">SOURCE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>07 / LOOPSATELLITE</strong>
-
-<sub>EARTH OBSERVATION · TIME SERIES · GEOSPATIAL AI</sub>
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/loopsatellite.svg" width="100%" height="76" alt="Animated LoopSatellite wetland observation and water time-series illustration" />
-
-A wetland-monitoring system for the East Kolkata Wetlands. Deterministic satellite-derived water measurements and seasonal anomaly detection support evidence-backed investigation.
+<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/loopsatellite.svg" width="100%" height="76" alt="Animated LoopSatellite wetland observation workflow" />
 
 <a href="https://github.com/raunaksahahere/LoopSatellite">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>08 / JOCKY</strong>
-
-<sub>COLLABORATIVE PROJECT · PRIVATE REPOSITORY</sub>
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/jocky.svg" width="100%" height="76" alt="Animated JOCKY private collaborative project illustration" />
-
-A collaborative project. The repository is private, so implementation details are intentionally not expanded here.
-
-<a href="https://github.com/raunaksahahere/JOCKY">REPOSITORY LINK ↗</a>
 
 </td>
 </tr>
