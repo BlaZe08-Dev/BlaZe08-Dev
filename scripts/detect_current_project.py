@@ -93,14 +93,14 @@ def extract_readme_summary(markdown):
             continue
         if line.startswith("![") or line.startswith("<") or line.startswith("---"):
             continue
-        if re.match(r"^[-*+]\\s+\\[!\\[", line):
+        if re.match(r"^[-*+]\s+\[!\[", line):
             continue
-        line = re.sub(r"!\\[[^]]*\\]\\([^)]*\\)", "", line)
-        line = re.sub(r"\\[([^]]+)\\]\\([^)]*\\)", r"\\1", line)
-        line = re.sub(r"`([^`]*)`", r"\\1", line)
+        line = re.sub(r"!\[[^]]*\]\([^)]*\)", "", line)
+        line = re.sub(r"\[([^]]+)\]\([^)]*\)", r"\1", line)
+        line = re.sub(r"`([^`]*)`", r"\1", line)
         line = re.sub(r"<[^>]+>", "", line)
         line = re.sub(r"[*_~]", "", line)
-        line = re.sub(r"\\s+", " ", line).strip(" -•")
+        line = re.sub(r"\s+", " ", line).strip(" -•")
         if len(line) < 45:
             continue
         candidates.append(line)
