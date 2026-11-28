@@ -91,6 +91,8 @@ def extract_readme_summary(markdown):
             continue
         if line.startswith("#") or line.startswith(">") or line.startswith("|"):
             continue
+        if line.startswith("🔗") or "Live site:" in line or "Live demo:" in line:
+            continue
         if line.startswith("![") or line.startswith("<") or line.startswith("---"):
             continue
         if re.match(r"^[-*+]\s+\[!\[", line):
@@ -107,13 +109,15 @@ def extract_readme_summary(markdown):
         if len(candidates) == 2:
             break
     summary = " ".join(candidates)
-    if len(summary) > 230:
-        summary = summary[:227].rsplit(" ", 1)[0] + "..."
+    if len(summary) > 200:
+        summary = summary[:197].rsplit(" ", 1)[0] + "..."
     return summary
 
 def read_repository_summary(full_name, fallback=""):
     try:
         document = api_get(f"{API}/repos/{full_name}/readme")
+        if not isinstance(document, dict):
+            return fallback or "README not available yet"
         encoded = document.get("content", "")
         if encoded:
             markdown = base64.b64decode(encoded).decode("utf-8", errors="replace")
