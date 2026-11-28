@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Detect the user's active GitHub project and update the profile README + hero."""
+import base64
 import json
 import os
 import re
@@ -57,6 +58,72 @@ PROJECTS = {
 # JOCKY is intentionally excluded: it is private and belongs to another owner.
 # A profile-repository GITHUB_TOKEN cannot read another user's private repository.
 
+DISPLAY_NAMES = {
+    "BlaZe08-Dev/MiniCloud": "MiniCloud",
+    "BlaZe08-Dev/Harmoniq": "Harmoniq",
+    "BlaZe08-Dev/MigrationX": "MigrationX",
+    "BlaZe08-Dev/Crime-Intel": "CrimeIntel",
+    "BlaZe08-Dev/vista": "Vista.js",
+    "BlaZe08-Dev/TBA-Business-Auditor": "Business Auditor",
+    "BlaZe08-Dev/Smart-AI-expense-Categorizer": "Smart Expense Analyzer",
+    "BlaZe08-Dev/cafe-website": "Amara Café",
+    "BlaZe08-Dev/salon-demo": "Salon Website Template",
+    "BlaZe08-Dev/flakeprint-frontend": "Flakeprint Frontend",
+    "raunaksahahere/flakeprint": "Flakeprint",
+    "raunaksahahere/kavachPay": "Kavach Pay",
+    "raunaksahahere/webThreatDetection": "WebThreatDetection",
+    "raunaksahahere/LoopSatellite": "LoopSatellite",
+}
+
+def extract_readme_summary(markdown):
+    """Extract a compact, human-readable project summary from a repository README."""
+    if not markdown:
+        return ""
+    lines = markdown.splitlines()
+    in_code = False
+    candidates = []
+    for raw in lines:
+        line = raw.strip()
+        if line.startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or not line:
+            continue
+        if line.startswith("#") or line.startswith(">") or line.startswith("|"):
+            continue
+        if line.startswith("![") or line.startswith("<") or line.startswith("---"):
+            continue
+        if re.match(r"^[-*+]\\s+\\[!\\[", line):
+            continue
+        line = re.sub(r"!\\[[^]]*\\]\\([^)]*\\)", "", line)
+        line = re.sub(r"\\[([^]]+)\\]\\([^)]*\\)", r"\\1", line)
+        line = re.sub(r"`([^`]*)`", r"\\1", line)
+        line = re.sub(r"<[^>]+>", "", line)
+        line = re.sub(r"[*_~]", "", line)
+        line = re.sub(r"\\s+", " ", line).strip(" -•")
+        if len(line) < 45:
+            continue
+        candidates.append(line)
+        if len(candidates) == 2:
+            break
+    summary = " ".join(candidates)
+    if len(summary) > 230:
+        summary = summary[:227].rsplit(" ", 1)[0] + "..."
+    return summary
+
+def read_repository_summary(full_name, fallback=""):
+    try:
+        document = api_get(f"{API}/repos/{full_name}/readme")
+        encoded = document.get("content", "")
+        if encoded:
+            markdown = base64.b64decode(encoded).decode("utf-8", errors="replace")
+            summary = extract_readme_summary(markdown)
+            if summary:
+                return summary
+    except Exception as error:
+        print(f"README summary unavailable for {full_name}: {error}")
+    return fallback or "README not available yet"
+
 def discover_repositories():
     if not os.environ.get("REPOSITORY_DISCOVERY_TOKEN", "").strip():
         raise SystemExit("Add REPOSITORY_DISCOVERY_TOKEN as a repository Actions secret to discover owned and collaborative repositories.")
@@ -81,26 +148,31 @@ def discover_repositories():
             owner_login = (repo.get("owner") or {}).get("login", "")
             kind = "PERSONAL" if owner_login.lower() == USERNAME.lower() else "COLLABORATIVE"
             name = repo.get("name") or full_name
-            existing = next((k for k, v in PROJECTS.items() if v["repo"].lower() == full_name.lower()), None)
-            key = existing or (name if name not in PROJECTS else full_name)
-            config = PROJECTS.get(key, {})
+            display_name = DISPLAY_NAMES.get(full_name, name)
+            fallback = repo.get("description") or ""
+            summary = read_repository_summary(full_name, fallback)
             discovered.append({
-                "key": key, "name": name, "full_name": full_name,
+                "key": display_name, "name": display_name, "full_name": full_name,
                 "url": repo.get("html_url") or f"https://github.com/{full_name}",
                 "owner": owner_login, "kind": kind,
                 "private": bool(repo.get("private")), "archived": bool(repo.get("archived")),
-                "description": repo.get("description") or config.get("subtitle") or "Project repository",
-                "updated_at": repo.get("pushed_at") or repo.get("updated_at") or "",
+                "description": summary, "updated_at": repo.get("pushed_at") or repo.get("updated_at") or "",
             })
-            if key not in PROJECTS:
-                PROJECTS[key] = {
-                    "repo": full_name,
-                    "url": repo.get("html_url") or f"https://github.com/{full_name}",
-                    "subtitle": repo.get("description") or "GitHub project",
-                }
         if len(repos) < 100:
             break
         page += 1
+
+    # The same live repository inventory powers both the public directory and
+    # the private current-project detector. New public repositories are not
+    # dependent on a manually maintained PROJECTS dictionary.
+    PROJECTS.clear()
+    for item in discovered:
+        PROJECTS[item["key"]] = {
+            "repo": item["full_name"],
+            "url": item["url"],
+            "subtitle": item["description"],
+        }
+    print(f"Read project summaries from {len(discovered)} public repositories.")
     return discovered
 
 def repository_commit_count(full_name):
@@ -295,7 +367,7 @@ def main():
         project_label = "AWAITING ACTIVITY SIGNAL"
         project_url = f"https://github.com/{OWNER}"
         today_label = "10 COMMITS TO ACTIVATE"
-        week_label = "CHECKED HOURLY"
+        week_label = "CHECKED EVERY 30 MINUTES"
         status_label = "AUTOMATIC DETECTION"
         latest = "No project has reached the daily threshold yet"
         subtitle = "10 qualifying commits in one India-local day"
