@@ -20,10 +20,17 @@ on:
           - auto
           - MiniCloud
           - Harmoniq
+          - MigrationX
+          - CrimeIntel
+          - Vista.js
+          - Business Auditor
+          - Smart Expense Analyzer
+          - Amara Café
+          - Salon Website Template
+          - Flakeprint Frontend
+          - Flakeprint
           - Kavach Pay
           - WebThreatDetection
-          - RogueSignal
-          - LoopSpill
           - LoopSatellite
 
 permissions:
