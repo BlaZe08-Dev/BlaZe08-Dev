@@ -263,7 +263,7 @@ Automatically discovered repositories, grouped by ownership and ranked by total 
 |---|---|---:|---|
 | [MiniCloud](https://github.com/BlaZe08-Dev/MiniCloud) | MiniCloud is a learning-oriented distributed job-execution platform written in Go (standard library plus pgx v5), with PostgreSQL 16 as the durable source of truth. A central coordinator accepts... | 777 | Active |
 | [Vista.js](https://github.com/BlaZe08-Dev/vista) | Vista.js is a React 19 framework with App Router conventions, React Server Components, standalone .vista output, and a dual-engine model: | 121 | Active |
-| [Flakeprint Frontend](https://github.com/BlaZe08-Dev/flakeprint-frontend) | React 19 + TypeScript frontend for Flakeprint, with a landing page, CI dashboard, project views and an interactive GitHub Actions quickstart. | 45 | Active |
+| [Flakeprint Frontend](https://github.com/BlaZe08-Dev/flakeprint-frontend) | React 19 + TypeScript frontend for Flakeprint, with a landing page, CI dashboard, project views and an interactive GitHub Actions quickstart. | 44 | Active |
 | [CrimeIntel](https://github.com/BlaZe08-Dev/Crime-Intel) | AI-powered criminal-network analysis for a single investigator. A Flutter Linux desktop app with a synthetic criminal database, a retrieval-grounded chat assistant, an automatically derived... | 44 | Active |
 | [Harmoniq](https://github.com/BlaZe08-Dev/Harmoniq) | Harmoniq is a modern, Spotify-inspired music streaming web app built with Flask and JavaScript. It provides a clean UI, smooth user experience, and dynamic music playback using the Jamendo API. | 42 | Active |
 | [MigrationX](https://github.com/BlaZe08-Dev/MigrationX) | MigrationX is a Rust-based PostgreSQL migration risk analysis and simulation toolkit. Its goal is to inspect migration SQL, identify structural and locking hazards, exercise migrations in... | 17 | Active |
@@ -278,7 +278,7 @@ Automatically discovered repositories, grouped by ownership and ranked by total 
 
 | Repository | Description | Commits | Status |
 |---|---|---:|---|
-| [Flakeprint](https://github.com/raunaksahahere/flakeprint) | Flakeprint finds tests that fail and then pass on unchanged code. It runs as a GitHub Action after your tests, keeps its history on a flakeprint-data branch in your own repository, and links every... | 52 | Active |
+| [Flakeprint](https://github.com/raunaksahahere/flakeprint) | Flakeprint finds tests that fail and then pass on unchanged code. It runs as a GitHub Action after your tests, keeps its history on a flakeprint-data branch in your own repository, and links every... | 70 | Active |
 | [Kavach Pay](https://github.com/raunaksahahere/kavachPay) | A simulated UPI-style payment app with a fraud shield that speaks up in the ten seconds before money leaves your account. | 40 | Active |
 | [WebThreatDetection](https://github.com/raunaksahahere/webThreatDetection) | Paste a suspicious link, message, raw e-mail or QR code and get an evidence-based risk assessment. Every finding carries its source and its limitations. An AI explanation is grounded in those... | 35 | Active |
 | [LoopSatellite](https://github.com/raunaksahahere/LoopSatellite) | A satellite-based monitoring tool that tells the difference between a wetland pond that shrank because it's April and one that shrank because someone filled it in — then builds an evidence-backed... | 32 | Active |
