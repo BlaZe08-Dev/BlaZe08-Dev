@@ -30,7 +30,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick python3-pil
-          magick assets/koi-pond.svg -resize 720x960! koi/pond-background.png
+          magick assets/koi-pond.svg -resize 960x420! koi/pond-background.png
           python3 - <<'PY'
           from PIL import Image, ImageSequence
 
@@ -40,7 +40,7 @@ jobs:
           durations = []
 
           for frame in ImageSequence.Iterator(source):
-              koi = frame.convert("RGBA").rotate(-90, expand=True, resample=Image.Resampling.BICUBIC)
+              koi = frame.convert("RGBA")
               canvas = background.copy()
               x = (canvas.width - koi.width) // 2
               y = (canvas.height - koi.height) // 2
