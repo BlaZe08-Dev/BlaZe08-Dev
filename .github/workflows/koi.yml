@@ -40,7 +40,7 @@ jobs:
           durations = []
 
           for frame in ImageSequence.Iterator(source):
-              koi = frame.convert("RGBA")
+              koi = frame.convert("RGBA").rotate(-90, expand=True, resample=Image.Resampling.BICUBIC)
               canvas = background.copy()
               x = (canvas.width - koi.width) // 2
               y = (canvas.height - koi.height) // 2
