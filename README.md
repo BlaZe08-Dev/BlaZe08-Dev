@@ -252,38 +252,6 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 </tr>
 </table>
 
-## ◈ 02.5 — REPOSITORY INDEX
-
-Automatically discovered repositories, grouped by ownership and ranked by total repository commits. Projects owned by my account are listed as independent work; repositories owned by others are listed as collaborative work.
-
-<!-- AUTO-REPOSITORY-DIRECTORY:START -->
-### Independent projects
-
-| Repository | Description | Commits | Status |
-|---|---|---:|---|
-| [MiniCloud](https://github.com/BlaZe08-Dev/MiniCloud) | MiniCloud is a learning-oriented distributed job-execution platform written in Go (standard library plus pgx v5), with PostgreSQL 16 as the durable source of truth. A central coordinator accepts... | 791 | Active |
-| [Vista.js](https://github.com/BlaZe08-Dev/vista) | Vista.js is a React 19 framework with App Router conventions, React Server Components, standalone .vista output, and a dual-engine model: | 121 | Active |
-| [Flakeprint Frontend](https://github.com/BlaZe08-Dev/flakeprint-frontend) | React 19 + TypeScript frontend for Flakeprint, with a landing page, CI dashboard, project views and an interactive GitHub Actions quickstart. | 44 | Active |
-| [CrimeIntel](https://github.com/BlaZe08-Dev/Crime-Intel) | AI-powered criminal-network analysis for a single investigator. A Flutter Linux desktop app with a synthetic criminal database, a retrieval-grounded chat assistant, an automatically derived... | 44 | Active |
-| [Harmoniq](https://github.com/BlaZe08-Dev/Harmoniq) | Harmoniq is a modern, Spotify-inspired music streaming web app built with Flask and JavaScript. It provides a clean UI, smooth user experience, and dynamic music playback using the Jamendo API. | 42 | Active |
-| [MigrationX](https://github.com/BlaZe08-Dev/MigrationX) | MigrationX is a Rust-based PostgreSQL migration risk analysis and simulation toolkit. Its goal is to inspect migration SQL, identify structural and locking hazards, exercise migrations in... | 17 | Active |
-| [Smart Expense Analyzer](https://github.com/BlaZe08-Dev/Smart-AI-expense-Categorizer) | An AI-powered web app that analyzes bank statement PDFs and provides smart insights into spending habits. | 10 | Active |
-| [flakeprint-demo-playwright](https://github.com/BlaZe08-Dev/flakeprint-demo-playwright) | Tiny Shop is a small web app (plain HTML/JS, no framework) with a fake JSON backend (server.js, Node, no dependencies) that answers with random latency. It has 14 Playwright browser tests... | 4 | Active |
-| [flakeprint-demo-python](https://github.com/BlaZe08-Dev/flakeprint-demo-python) | A small billing module (billing/: invoices, tax, coupons, receipt e-mails, revenue reports) with 36 pytest tests. 31 of them are solid. 5 are flaky on purpose, each with one real-world cause, so... | 3 | Active |
-| [flakeprint-demo-node](https://github.com/BlaZe08-Dev/flakeprint-demo-node) | A small orders/checkout API in Node.js + TypeScript, tested with Vitest, used to demo Flakeprint. Most tests are solid. Five are flaky on purpose, each for one common real-world reason, and one is... | 3 | Active |
-| [Amara Café](https://github.com/BlaZe08-Dev/cafe-website) | A single-page, responsive website design for Amara, a lounge & café concept in Kolkata. | 3 | Active |
-| [Salon Website Template](https://github.com/BlaZe08-Dev/salon-demo) | A ready-to-sell website for beauty parlours and salons. Everything about the salon is set in one file, salon.json. Change that file, push to GitHub, and Vercel, Netlify or Cloudflare Pages builds... | 3 | Active |
-
-### Collaborative projects
-
-| Repository | Description | Commits | Status |
-|---|---|---:|---|
-| [Flakeprint](https://github.com/raunaksahahere/flakeprint) | Flakeprint finds tests that fail and then pass on unchanged code. It runs as a GitHub Action after your tests, keeps its history on a flakeprint-data branch in your own repository, and links every... | 70 | Active |
-| [Kavach Pay](https://github.com/raunaksahahere/kavachPay) | A simulated UPI-style payment app with a fraud shield that speaks up in the ten seconds before money leaves your account. | 40 | Active |
-| [WebThreatDetection](https://github.com/raunaksahahere/webThreatDetection) | Paste a suspicious link, message, raw e-mail or QR code and get an evidence-based risk assessment. Every finding carries its source and its limitations. An AI explanation is grounded in those... | 35 | Active |
-| [LoopSatellite](https://github.com/raunaksahahere/LoopSatellite) | A satellite-based monitoring tool that tells the difference between a wetland pond that shrank because it's April and one that shrank because someone filled it in — then builds an evidence-backed... | 32 | Active |
-<!-- AUTO-REPOSITORY-DIRECTORY:END -->
-
 ## ⬡ 03 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
@@ -352,7 +320,7 @@ Automatically discovered repositories, grouped by ownership and ranked by total 
 
 <br/>
 
-<img src="koi/pond.gif" width="320" alt="Animated pixel-art koi swimming over a dark Japanese-inspired pond, generated nightly from public GitHub activity" />
+<img src="koi/pond.gif" width="100%" alt="Animated pixel-art koi swimming over a wide dark Japanese-inspired pond, generated nightly from public GitHub activity" />
 
 <sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
 
