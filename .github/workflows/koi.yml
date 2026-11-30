@@ -31,10 +31,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y imagemagick
           magick assets/koi-pond.svg -resize 320x320 koi/pond-background.png
-          magick koi/pond-background.png \\
-            \\( koi/koi.gif -coalesce -resize 320x320 \\) \\
-            -gravity center -compose over -layers composite \\
-            -layers optimize -loop 0 koi/pond.gif
+          magick koi/pond-background.png \( koi/koi.gif -coalesce -resize 320x320 \) -gravity center -compose over -layers composite -layers optimize -loop 0 koi/pond.gif
 
       - name: Commit the koi if it changed
         shell: bash
