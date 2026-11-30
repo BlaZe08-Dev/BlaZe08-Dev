@@ -258,7 +258,7 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 
 <br/>
 
-<img src="koi/pond.gif" width="540" alt="Animated pixel-art koi swimming over a tall dark Japanese-inspired pond, generated nightly from public GitHub activity" />
+<img src="koi/pond.gif" width="100%" alt="Animated pixel-art koi centered at its original size over a wide dark Japanese-inspired pond, generated nightly from public GitHub activity" />
 
 <sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
 
