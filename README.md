@@ -352,7 +352,7 @@ Automatically discovered repositories, grouped by ownership and ranked by total 
 
 <br/>
 
-<img src="koi/koi.gif" width="256" alt="Animated pixel-art koi generated nightly from public GitHub activity" />
+<img src="koi/pond.gif" width="320" alt="Animated pixel-art koi swimming over a dark Japanese-inspired pond, generated nightly from public GitHub activity" />
 
 <sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
 
