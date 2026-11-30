@@ -344,6 +344,18 @@ Automatically discovered repositories, grouped by ownership and ranked by total 
 
 <img width="70%" src="https://streak-stats.demolab.com?user=BlaZe08-Dev&theme=dark&hide_border=true&background=10100f&ring=8DA697&fire=ED3426&currStreakLabel=8DA697" alt="GitHub contribution streak" />
 
+<br/><br/>
+
+<strong>THE GITHUB KOI · A LIVING CONTRIBUTION SIGNAL</strong>
+
+<sub>Daily activity shapes its growth, programming languages influence its colours, and sustained streaks unlock its full form. It rests during quiet periods and returns with your next contribution.</sub>
+
+<br/>
+
+<img src="koi/koi.gif" width="256" alt="Animated pixel-art koi generated nightly from public GitHub activity" />
+
+<sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
+
 </div>
 
 ## ⌁ 05 — OPEN CHANNELS
