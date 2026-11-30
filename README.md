@@ -252,6 +252,16 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 </tr>
 </table>
 
+<strong>THE GITHUB KOI · A LIVING CONTRIBUTION SIGNAL</strong>
+
+<sub>Daily activity shapes its growth, programming languages influence its colours, and sustained streaks unlock its full form. It rests during quiet periods and returns with your next contribution.</sub>
+
+<br/>
+
+<img src="koi/pond.gif" width="540" alt="Animated pixel-art koi swimming over a tall dark Japanese-inspired pond, generated nightly from public GitHub activity" />
+
+<sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
+
 ## ⬡ 03 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
@@ -314,15 +324,6 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 
 <br/><br/>
 
-<strong>THE GITHUB KOI · A LIVING CONTRIBUTION SIGNAL</strong>
-
-<sub>Daily activity shapes its growth, programming languages influence its colours, and sustained streaks unlock its full form. It rests during quiet periods and returns with your next contribution.</sub>
-
-<br/>
-
-<img src="koi/pond.gif" width="540" alt="Animated pixel-art koi swimming over a tall dark Japanese-inspired pond, generated nightly from public GitHub activity" />
-
-<sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
 
 </div>
 
