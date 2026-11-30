@@ -29,16 +29,32 @@ jobs:
         shell: bash
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          sudo apt-get install -y imagemagick python3-pil
           magick assets/koi-pond.svg -resize 320x320 koi/pond-background.png
-          mkdir -p "$RUNNER_TEMP/koi-frames"
-          magick koi/koi.gif -coalesce "$RUNNER_TEMP/koi-frames/frame-%04d.png"
-          for frame in "$RUNNER_TEMP"/koi-frames/frame-*.png; do
-            magick koi/pond-background.png "$frame" -gravity center -compose over -composite "$frame.composited.png"
-            mv "$frame.composited.png" "$frame"
-          done
-          delay="$(magick identify -format '%T' 'koi/koi.gif[0]')"
-          magick -delay "$delay" "$RUNNER_TEMP"/koi-frames/frame-*.png -loop 0 koi/pond.gif
+          python3 - <<'PY'
+          from PIL import Image, ImageSequence
+
+          background = Image.open("koi/pond-background.png").convert("RGBA")
+          source = Image.open("koi/koi.gif")
+          frames = []
+          durations = []
+
+          for frame in ImageSequence.Iterator(source):
+              koi = frame.convert("RGBA").resize(background.size, Image.Resampling.LANCZOS)
+              canvas = background.copy()
+              canvas.alpha_composite(koi)
+              frames.append(canvas.convert("RGB").convert("P", palette=Image.Palette.ADAPTIVE))
+              durations.append(frame.info.get("duration", source.info.get("duration", 100)))
+
+          frames[0].save(
+              "koi/pond.gif",
+              save_all=True,
+              append_images=frames[1:],
+              duration=durations,
+              loop=0,
+              optimize=False,
+          )
+          PY
 
       - name: Commit the koi if it changed
         shell: bash
