@@ -25,10 +25,21 @@ jobs:
         with:
           body: white
           output-dir: koi
+      - name: Composite the koi over the pond
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          magick assets/koi-pond.svg -resize 320x320 koi/pond-background.png
+          magick koi/pond-background.png \\
+            \\( koi/koi.gif -coalesce -resize 320x320 \\) \\
+            -gravity center -compose over -layers composite \\
+            -layers optimize -loop 0 koi/pond.gif
+
       - name: Commit the koi if it changed
         shell: bash
         run: |
-          git add koi/koi.gif
+          git add koi/koi.gif koi/pond.gif
           if git diff --cached --quiet; then
             echo "The koi is unchanged; nothing to commit."
             exit 0
