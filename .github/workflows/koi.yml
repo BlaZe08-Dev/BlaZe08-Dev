@@ -37,7 +37,7 @@ jobs:
             magick koi/pond-background.png "$frame" -gravity center -compose over -composite "$frame.composited.png"
             mv "$frame.composited.png" "$frame"
           done
-          delay="$(magick identify -format '%T\\n' koi/koi.gif | head -n 1)"
+          delay="$(magick identify -format '%T' 'koi/koi.gif[0]')"
           magick -delay "$delay" "$RUNNER_TEMP"/koi-frames/frame-*.png -loop 0 koi/pond.gif
 
       - name: Commit the koi if it changed
