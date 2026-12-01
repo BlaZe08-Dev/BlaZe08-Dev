@@ -69,14 +69,3 @@ jobs:
           PROJECT_OVERRIDE: ${{ inputs.project }}
         run: python scripts/detect_current_project.py
 
-      - name: Commit generated repository index
-        run: |
-          if ! git diff --quiet -- README.md; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "chore(profile): refresh repository directory"
-            git pull --rebase origin main
-            git push
-          fi
-
