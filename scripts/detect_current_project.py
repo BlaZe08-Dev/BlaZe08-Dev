@@ -338,7 +338,7 @@ def main():
             raise SystemExit(f"Unknown manual project selection: {OVERRIDE_INPUT}")
 
     repositories = discover_repositories()
-    update_readme_directory(repositories)
+    print("Curated README mode: automatic repository directory generation is disabled.")
     activity = collect_activity(now)
     eligible = [
         name for name, values in activity.items()
