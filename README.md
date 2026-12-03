@@ -314,7 +314,9 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated all-time commit telemetry banner" />
+<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated telemetry showing GitHub-counted all-time commit contributions, refreshed daily" />
+
+<sub>Commit contribution count sourced from GitHub's contribution data and refreshed daily.</sub>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlaZe08-Dev&layout=compact&hide_border=true&bg_color=10100f&title_color=8DA697&text_color=FAFAF9" alt="Most used languages" />
 
