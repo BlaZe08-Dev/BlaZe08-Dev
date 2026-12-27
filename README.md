@@ -6,13 +6,6 @@
 
 <br/>
 
-<a href="mailto:neeleshmalakar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8DA697?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Neelesh" /></a>
-<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://img.shields.io/badge/LINKEDIN-ED3426?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/neels_archive/"><img src="https://img.shields.io/badge/INSTAGRAM-8DA697?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
-<a href="https://medium.com/@Neelesh08"><img src="https://img.shields.io/badge/MEDIUM-ED3426?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
-<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://img.shields.io/badge/CREDLY-8DA697?style=for-the-badge&logo=credly&logoColor=black" alt="Credly" /></a>
-<a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-ED3426?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
-
 **Think clearly. Build deliberately. Keep iterating.**
 
 <p>
@@ -45,7 +38,20 @@ My interests sit at the intersection of **backend engineering, distributed syste
   <strong>My engineering principle:</strong> Don't just make it work. Understand why it works, where it breaks, and what it takes to make it dependable.
 </blockquote>
 
-## ◉ 01 — THE CORE SYSTEM
+## ⌁ 01 — OPEN CHANNELS
+
+<div align="center">
+
+<a href="mailto:neeleshmalakar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8DA697?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Neelesh" /></a>
+<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://img.shields.io/badge/LINKEDIN-ED3426?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/neels_archive/"><img src="https://img.shields.io/badge/INSTAGRAM-8DA697?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
+<a href="https://medium.com/@Neelesh08"><img src="https://img.shields.io/badge/MEDIUM-ED3426?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
+<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://img.shields.io/badge/CREDLY-8DA697?style=for-the-badge&logo=credly&logoColor=black" alt="Credly" /></a>
+<a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-ED3426?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
+
+</div>
+
+## ◉ 02 — THE CORE SYSTEM
 
 <div align="center">
 
@@ -90,9 +96,9 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 </div>
 
-## ⌘ 02 — PROJECT FIELDNOTES
+## ⌘ 03 — PROJECT FIELDNOTES
 
-My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its own section above.
+My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its own section above.
 
 <!-- showcase:start -->
 <div align="center">
@@ -105,7 +111,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 </div>
 <!-- showcase:end -->
 
-## ▤ 03 — CONTRIBUTION TELEMETRY
+## ▤ 04 — CONTRIBUTION TELEMETRY
 
 <div align="center">
 
@@ -117,7 +123,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 
 </div>
 
-## ⬡ 04 — THE ENGINEERING TOOLCHAIN
+## ⬡ 05 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
 
@@ -165,7 +171,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 
 </div>
 
-## ≈ 05 — THE GITHUB KOI
+## ≈ 06 — THE GITHUB KOI
 
 <div align="center">
 
@@ -179,7 +185,7 @@ cruise today · 10-week streak · 2,688 contributions
 
 </div>
 
-## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **5 merged** across 4 projects · 1 in review
@@ -194,7 +200,7 @@ cruise today · 10-week streak · 2,688 contributions
 | **[Vista.js](https://github.com/Mantitup-Org/vista)**<br/><sub>A React framework with Server Components and a Rust-backed build engine.</sub> | [Built-in middleware system](https://github.com/Mantitup-Org/vista/pull/15) | Merged<br/><sub>17&nbsp;Sep&nbsp;2026</sub> |
 <!-- open-source:end -->
 
-## ⚇ 07 — COLLABORATIVE PROJECTS
+## ⚇ 08 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
