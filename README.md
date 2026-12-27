@@ -206,9 +206,10 @@ Built with teammates. My part is counted from each repository's commits and merg
 <!-- collaborative:start -->
 | Project | What it does | My part |
 |:---|:---|:---|
-| **[BusTruth](https://github.com/BlaZe08-Dev/Where-is-my-bus)** · [Live](https://bustruth.onrender.com) | Audits a city's live bus feed and gives riders a reliability score for every route. | 54&nbsp;commits |
-| **[Flakeprint](https://github.com/raunaksahahere/flakeprint)** | Finds tests that fail and then pass on unchanged code, and links each one to the CI runs behind it. | 10&nbsp;commits<br/>4&nbsp;merged&nbsp;PRs |
-| **[CrimeIntel](https://github.com/BlaZe08-Dev/Crime-Intel)** | A Linux desktop workspace for investigators, with a relationship graph and a tamper-evident audit log. | 28&nbsp;commits |
+| **[BusTruth](https://github.com/BlaZe08-Dev/Where-is-my-bus)** · [Live](https://bustruth.onrender.com) | Audits a city's live bus feed and gives riders a reliability score for every route. | 59&nbsp;commits |
+| **[Flakeprint](https://github.com/raunaksahahere/flakeprint)** | Finds tests that fail and then pass on unchanged code, and links each one to the CI runs behind it. | 14&nbsp;commits<br/>4&nbsp;merged&nbsp;PRs |
+| **[CrimeIntel](https://github.com/BlaZe08-Dev/Crime-Intel)** | A Linux desktop workspace for investigators, with a relationship graph and a tamper-evident audit log. | 32&nbsp;commits |
+| **[MigrationX](https://github.com/BlaZe08-Dev/MigrationX)** | Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before… | 19&nbsp;commits |
 | **[Kavach Pay](https://github.com/raunaksahahere/kavachPay)** | A simulated UPI app that stops a suspicious payment and explains why in plain language. | 12&nbsp;commits |
 | **[WebThreatDetection](https://github.com/raunaksahahere/webThreatDetection)** | Checks a suspicious link, message, e-mail or QR code and shows the evidence for every finding. | 1&nbsp;merged&nbsp;PR |
 <!-- collaborative:end -->
