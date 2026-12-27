@@ -14,6 +14,11 @@
   <a href="https://github.com/BlaZe08-Dev/MiniCloud"><img src="https://img.shields.io/badge/FLAGSHIP-MINICLOUD-8DA697?style=flat-square&logo=go&logoColor=black" alt="Flagship project MiniCloud" /></a>
 </p>
 
+<p>
+  <a href="#-02--project-fieldnotes"><img src="https://img.shields.io/badge/VIEW%20PROJECTS-8DA697?style=for-the-badge" alt="View projects" /></a>
+  <a href="#-05--open-channels"><img src="https://img.shields.io/badge/LET%27S%20CONNECT-ED3426?style=for-the-badge" alt="Let's connect" /></a>
+</p>
+
 <code>AI & DATA SCIENCE</code> &nbsp;·&nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp;·&nbsp; <code>DISTRIBUTED SYSTEMS</code>
 
 <br/>
@@ -47,7 +52,7 @@ My interests sit at the intersection of **backend engineering, distributed syste
   <img src="https://img.shields.io/badge/PROJECT-MINICLOUD-8DA697?style=for-the-badge&logo=go&logoColor=black" alt="MiniCloud" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/RELEASE-v1.1.0-151514?style=for-the-badge&logo=github&logoColor=8DA697" alt="Version 1.1.0" />
+<a href="https://github.com/BlaZe08-Dev/MiniCloud/releases/latest"><img src="https://img.shields.io/github/v/release/BlaZe08-Dev/MiniCloud?style=for-the-badge&logo=github&logoColor=8DA697&label=RELEASE&labelColor=151514&color=151514" alt="Latest MiniCloud release" /></a>
 &nbsp;
 <img src="https://img.shields.io/badge/STATUS-LEARNING%20%2F%20PRE--PRODUCTION-111111?style=for-the-badge" alt="Learning and pre-production status" />
 
@@ -62,7 +67,9 @@ My interests sit at the intersection of **backend engineering, distributed syste
 - Independent worker processes that pull and execute allowlisted tasks with bounded concurrency.
 - PostgreSQL as the durable source of truth for jobs, attempts, workers and execution records.
 - A CLI for job submission, status inspection, attempt history and worker-capacity monitoring.
-- Assignment-based round-robin and FIFO-pull dispatch policies, bounded retries and lease-based attempt handling.
+- Round-robin placement across worker slots, bounded retries and lease-based attempt handling.
+- TLS 1.3, scoped client tokens and mutual-TLS worker certificates, required for any listener beyond localhost.
+- Rootless Docker isolation for approved container jobs.
 
 **Animated architecture**
 
@@ -70,11 +77,11 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 <img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/minicloud-architecture.svg" width="100%" alt="Animated MiniCloud architecture showing client submission, coordinator dispatch, worker execution and heartbeats, and PostgreSQL persistence" />
 
-<sub>Moving packets illustrate job submission, worker dispatch, heartbeats, execution results and durable-state updates. This is the current v1.1.0 topology—not a future-state design.</sub>
+<sub>Moving packets illustrate job submission, worker dispatch, heartbeats, execution results and durable-state updates. This is the current topology, not a future-state design.</sub>
 
 </div>
 
-**Engineering note:** MiniCloud v1.1.0 is a learning-oriented, pre-production system. It is not multi-tenant and its API/worker endpoints do not yet provide authentication, authorization or TLS. It must not be exposed to untrusted networks. AI-assisted dispatch and coordinator failover remain post-V1 design ideas, not implemented capabilities.
+**Engineering note:** MiniCloud is a learning-oriented, pre-production system. It runs a single coordinator with no failover, and a job can run more than once after a crash, so its effects must be safe to repeat. Containers share the host kernel, so it should only run work you trust.
 
 <div align="center">
 
@@ -84,183 +91,45 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 ## ⌘ 02 — PROJECT FIELDNOTES
 
-A few builds worth exploring. The complete public repository inventory is generated below.
+Click any card to open its repository. [MiniCloud](#-01--the-core-system) has its own section above.
 
 ### ↳ INDEPENDENT BUILDS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<strong>01 / MINICLOUD</strong>
+<a href="https://github.com/BlaZe08-Dev/vista"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/vista.svg" width="410" alt="Vista.js: A React framework with App Router conventions, Server Components and two build engines: webpack and the Rust-backed Flashpack." /></a>
+<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
+<a href="https://github.com/BlaZe08-Dev/Crime-Intel"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/crimeintel.svg" width="410" alt="CrimeIntel: A Linux desktop workspace for investigators: a derived relationship graph, a grounded assistant and a tamper-evident audit log. Synthetic data." /></a>
+<a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
 
-<sub>GO · DISTRIBUTED SYSTEMS · POSTGRESQL</sub>
+<sub>TRY THEM LIVE: <a href="https://vista-js.vercel.app">Vista.js website ↗</a> · <a href="https://harmoniq-yvun.onrender.com">Harmoniq demo ↗</a></sub>
 
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/minicloud.svg" width="100%" height="76" alt="Animated MiniCloud job dispatch and worker execution" />
-
-A distributed job-execution platform built around coordinator/worker orchestration, durable state, leases, retries and failure handling.
-
-<a href="https://github.com/BlaZe08-Dev/MiniCloud">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>02 / VISTA.JS</strong>
-
-<sub>REACT 19 · RSC · FRAMEWORK ENGINEERING · RUST</sub>
-
-A React framework with App Router conventions, Server Components, standalone output and a dual-engine architecture: webpack-backed default and Rust-backed Flashpack.
-
-<a href="https://github.com/BlaZe08-Dev/vista">SOURCE ↗</a> · <a href="https://vista-js.vercel.app">WEBSITE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>03 / MIGRATIONX</strong>
-
-<sub>RUST · POSTGRESQL · MIGRATION SAFETY</sub>
-
-An early-stage migration-risk analysis system combining PostgreSQL AST inspection with disposable-database simulation and typed evidence contracts.
-
-<a href="https://github.com/BlaZe08-Dev/MigrationX">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>04 / CRIMEINTEL</strong>
-
-<sub>FLUTTER · LOCAL AI · GRAPH ANALYSIS</sub>
-
-A Linux desktop investigation workspace with a synthetic criminal dataset, retrieval-grounded assistant, derived relationship graph and tamper-evident audit log.
-
-<a href="https://github.com/BlaZe08-Dev/Crime-Intel">SOURCE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>05 / FLAKEPRINT FRONTEND</strong>
-
-<sub>FRONTEND · COMPANION REPOSITORY</sub>
-
-A public companion repository associated with the Flakeprint tooling effort. Its README is not published yet, so implementation details are intentionally not inferred here.
-
-<a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>06 / SMART EXPENSE ANALYZER</strong>
-
-<sub>REACT · FASTAPI · PDF EXTRACTION · ML</sub>
-
-Turns bank-statement PDFs into categorized transactions, editable spending categories and visual expense insights.
-
-<a href="https://github.com/BlaZe08-Dev/Smart-AI-expense-Categorizer">SOURCE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>07 / HARMONIQ</strong>
-
-<sub>FLASK · JAVASCRIPT · JAMENDO API</sub>
-
-A music discovery and playback app with search, queues, playlists and a responsive listening interface.
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/harmoniq.svg" width="100%" height="76" alt="Animated Harmoniq player with equalizer and playback timeline" />
-
-<a href="https://github.com/BlaZe08-Dev/Harmoniq">SOURCE ↗</a> · <a href="https://harmoniq-yvun.onrender.com">LIVE DEMO ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>08 / WEB EXPERIENCES</strong>
-
-<sub>REACT · VITE · RESPONSIVE UI · VERCEL</sub>
-
-Amara is a responsive lounge-and-café concept site; Salon Demo is a reusable, JSON-configured salon website template with WhatsApp enquiries.
-
-<a href="https://github.com/BlaZe08-Dev/cafe-website">AMARA ↗</a> · <a href="https://github.com/BlaZe08-Dev/salon-demo">SALON TEMPLATE ↗</a>
-
-</td>
-</tr>
-</table>
+</div>
 
 ### ↳ COLLABORATIVE BUILDS
 
-<sub>These repositories are owned by teammates. They are presented as collaborative work, not solo projects.</sub>
+<sub>Built with teammates. Most of these repositories live in a teammate's account.</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<strong>09 / FLAKEPRINT</strong>
+<a href="https://github.com/BlaZe08-Dev/Where-is-my-bus"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/bustruth.svg" width="410" alt="BusTruth: Audits a city's live bus feed, then gives riders a reliability score for every route and remembers their commute." /></a>
+<a href="https://github.com/raunaksahahere/flakeprint"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/flakeprint.svg" width="410" alt="Flakeprint: Finds tests that fail and then pass on unchanged code, and links every finding to the exact CI runs behind it." /></a>
+<a href="https://github.com/raunaksahahere/kavachPay"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/kavachpay.svg" width="410" alt="Kavach Pay: A simulated UPI app whose risk engine stops a suspicious payment and says why, in English, Hindi or Bengali." /></a>
+<a href="https://github.com/raunaksahahere/webThreatDetection"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/webthreatdetection.svg" width="410" alt="WebThreatDetection: Paste a suspicious link, message, e-mail or QR code and get a risk report where every finding carries its source." /></a>
+<a href="https://github.com/raunaksahahere/LoopSatellite"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/loopsatellite.svg" width="410" alt="LoopSatellite: Tells a pond that shrank because it is April from one that somebody filled in, across the East Kolkata Wetlands." /></a>
+<a href="https://github.com/raunaksahahere/LoopSpill"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/loopspill.svg" width="410" alt="LoopSpill: Finds an oil slick in radar imagery, runs the sea backwards to where it started and ranks the ships that were there." /></a>
 
-<sub>GITHUB ACTIONS · TEST RELIABILITY · DEVELOPER TOOLING</sub>
+<sub>MORE: <a href="https://bustruth.onrender.com">BusTruth live app ↗</a> · <a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">Flakeprint frontend ↗</a></sub>
 
-Finds tests that fail and then pass on unchanged code, preserving run-linked evidence across CI attempts.
+</div>
 
-<a href="https://github.com/raunaksahahere/flakeprint">SOURCE ↗</a> · <a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">FRONTEND REPOSITORY ↗</a>
+### ↳ SMALLER BUILDS
 
-</td>
-<td width="50%" valign="top">
-
-<strong>10 / KAVACH PAY</strong>
-
-<sub>NEXT.JS · POSTGRESQL · FRAUD RISK</sub>
-
-A simulated UPI-style payment app with a deterministic risk engine that explains suspicious payment and collect requests.
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/kavach.svg" width="100%" height="76" alt="Animated Kavach Pay risk decision workflow" />
-
-<a href="https://github.com/raunaksahahere/kavachPay">SOURCE ↗</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<strong>11 / WEBTHREATDETECTION</strong>
-
-<sub>CYBERSECURITY · REACT · PYTHON · WEB3</sub>
-
-Investigates suspicious URLs, messages, emails and QR codes with evidence-grounded findings and an independently verifiable report registry.
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/webthreat.svg" width="100%" height="76" alt="Animated WebThreatDetection evidence scanner" />
-
-<a href="https://github.com/raunaksahahere/webThreatDetection">SOURCE ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<strong>12 / LOOPSATELLITE</strong>
-
-<sub>EARTH OBSERVATION · TIME SERIES · GEOINT</sub>
-
-Uses deterministic satellite-derived water measurements and seasonal anomaly detection to support evidence-backed wetland monitoring.
-
-<br/><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/project-animations/loopsatellite.svg" width="100%" height="76" alt="Animated LoopSatellite wetland observation workflow" />
-
-<a href="https://github.com/raunaksahahere/LoopSatellite">SOURCE ↗</a>
-
-</td>
-</tr>
-</table>
-
-<strong>THE GITHUB KOI · A LIVING CONTRIBUTION SIGNAL</strong>
-
-<sub>Daily activity shapes its growth, programming languages influence its colours, and sustained streaks unlock its full form. It rests during quiet periods and returns with your next contribution.</sub>
-
-<br/>
-
-<img src="koi/pond.gif" width="100%" alt="Animated pixel-art koi centered at its original size over a wide dark Japanese-inspired pond, generated nightly from public GitHub activity" />
-
-<sub>Generated nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a> · <a href="https://github.com/yalongwastaken/git-koi/blob/main/docs/getting-started.md">How it works</a></sub>
+| Project | What it does | Links |
+|:---|:---|:---|
+| **Smart Expense Analyzer** | Turns bank-statement PDFs into categorized transactions and spending charts. React and FastAPI. | [Source](https://github.com/BlaZe08-Dev/Smart-AI-expense-Categorizer) |
+| **Amara** | A responsive lounge and café concept site for Kolkata. | [Source](https://github.com/BlaZe08-Dev/cafe-website) · [Live](https://cafe-website-rust-eight.vercel.app/) |
+| **Salon Website Template** | A salon site set up from one JSON file, with bookings sent to WhatsApp. | [Source](https://github.com/BlaZe08-Dev/salon-demo) · [Live](https://salon-ebon-six.vercel.app) |
 
 ## ⬡ 03 — THE ENGINEERING TOOLCHAIN
 
@@ -314,9 +183,11 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated telemetry showing GitHub-counted all-time commit contributions, refreshed daily" />
+<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/contribution-graph.svg" width="100%" alt="Graph of my daily GitHub contributions over the last 30 days, with contribution and commit totals" />
 
-<sub>Commit contribution count sourced from GitHub's contribution data and refreshed daily.</sub>
+<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated telemetry showing GitHub-counted all-time commit contributions, refreshed every six hours" />
+
+<sub>Both are counted from GitHub's contribution data and refresh every six hours.</sub>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlaZe08-Dev&layout=compact&hide_border=true&bg_color=10100f&title_color=8DA697&text_color=FAFAF9" alt="Most used languages" />
 
@@ -324,8 +195,18 @@ Uses deterministic satellite-derived water measurements and seasonal anomaly det
 
 <img width="70%" src="https://streak-stats.demolab.com?user=BlaZe08-Dev&theme=dark&hide_border=true&background=10100f&ring=8DA697&fire=ED3426&currStreakLabel=8DA697" alt="GitHub contribution streak" />
 
-<br/><br/>
+</div>
 
+### ↳ THE GITHUB KOI
+
+<div align="center">
+
+<img src="koi/pond.webp" width="100%" alt="Pixel-art koi swimming through a teal pond with lily pads, lotus flowers, reeds and stones, redrawn nightly from my public GitHub activity" />
+
+<!-- koi-line:start -->
+<!-- koi-line:end -->
+
+<sub>My activity sets its size, my languages set its colours, and a long streak unlocks its full form. Drawn nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a>.</sub>
 
 </div>
 
