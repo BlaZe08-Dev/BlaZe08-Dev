@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="t d">
-<title id="t">MiniCloud — animated execution dashboard</title><desc id="d">Current MiniCloud v1.1.0 architecture displayed as a dark operations dashboard with animated job flow, worker heartbeats, durable storage and system status indicators.</desc>
+<title id="t">MiniCloud — animated execution dashboard</title><desc id="d">Current MiniCloud architecture displayed as a dark operations dashboard with animated job flow, worker heartbeats, durable storage and system status indicators.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10100f"/><stop offset="1" stop-color="#070708"/></linearGradient><linearGradient id="sage" x2="1" y2="1"><stop stop-color="#8da697"/><stop offset="1" stop-color="#526d5d"/></linearGradient>
  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#302f2b" stroke-width=".6"/></pattern>
@@ -9,7 +9,7 @@
 <rect width="1000" height="650" rx="22" fill="url(#bg)"/><rect width="1000" height="650" rx="22" fill="url(#grid)" opacity=".5"/><rect x="1" y="1" width="998" height="648" rx="21" fill="none" stroke="#4e4d44"/>
 <rect x="18" y="18" width="964" height="614" rx="16" fill="#0c0c0b" stroke="#383731"/><path d="M18 70H982" stroke="#383731"/>
 <circle cx="45" cy="44" r="5" fill="#ed3426"/><circle cx="63" cy="44" r="5" fill="#eda231"/><circle cx="81" cy="44" r="5" fill="#8da697"/>
-<text x="104" y="48" class="mono tiny white">MINICLOUD / SYSTEM MAP</text><text x="956" y="48" class="mono tiny muted" text-anchor="end">V1.1.0 · CURRENT IMPLEMENTATION</text>
+<text x="104" y="48" class="mono tiny white">MINICLOUD / SYSTEM MAP</text><text x="956" y="48" class="mono tiny muted" text-anchor="end">CURRENT IMPLEMENTATION</text>
 <!-- status strip -->
 <rect x="40" y="88" width="920" height="48" rx="9" fill="#171715" stroke="#383731"/>
 <circle cx="62" cy="112" r="4" fill="#8da697" class="pulse"/><text x="76" y="116" class="mono tiny white">COORDINATOR</text><text x="200" y="116" class="mono tiny muted">JOB ROUTING</text><circle cx="335" cy="112" r="3" fill="#ed3426"/><text x="348" y="116" class="mono tiny muted">LEASED ATTEMPTS</text><circle cx="510" cy="112" r="3" fill="#eda231"/><text x="523" y="116" class="mono tiny muted">WORKER HEARTBEATS</text><circle cx="715" cy="112" r="3" fill="#8da697"/><text x="728" y="116" class="mono tiny muted">POSTGRESQL STATE</text>

@@ -21,22 +21,22 @@
 <text x="54" y="108" class="mono tiny" fill="#8da697">AI &amp; DATA SCIENCE · SOFTWARE ENGINEERING</text>
 <text x="50" y="184" class="ui white" font-size="66" font-weight="850" letter-spacing="-4">NEELESH</text><text x="50" y="247" class="ui white" font-size="66" font-weight="850" letter-spacing="-4">MALAKAR<tspan fill="#ed3426">.</tspan></text>
 <text x="55" y="284" class="ui" font-size="15" fill="#c6c4ba">Building practical software and exploring the systems</text><text x="55" y="307" class="ui" font-size="15" fill="#c6c4ba">that make it reliable, scalable and useful.</text>
-<rect x="54" y="333" width="158" height="38" rx="8" fill="url(#red)"/><text x="133" y="357" class="mono tiny" fill="#fff" text-anchor="middle" font-weight="700">LET'S CONNECT ↗</text>
-<rect x="222" y="333" width="152" height="38" rx="8" fill="#1a1a18" stroke="#4e4d44"/><text x="298" y="357" class="mono tiny white" text-anchor="middle">VIEW PROJECTS</text>
+<g transform="translate(0 -62)">
 <text x="55" y="414" class="mono tiny muted">CORE INTERESTS</text>
 <rect x="54" y="428" width="104" height="27" rx="13" fill="#202d25" stroke="#526b59"/><text x="106" y="446" class="mono" font-size="9" fill="#c9d8cc" text-anchor="middle">BACKEND</text>
 <rect x="166" y="428" width="126" height="27" rx="13" fill="#2b1b18" stroke="#754036"/><text x="229" y="446" class="mono" font-size="9" fill="#ff9b8d" text-anchor="middle">DISTRIBUTED</text>
 <rect x="300" y="428" width="104" height="27" rx="13" fill="#292820" stroke="#665a39"/><text x="352" y="446" class="mono" font-size="9" fill="#e7c98e" text-anchor="middle">APPLIED AI</text>
+</g>
+<text x="55" y="438" class="mono tiny muted">WORKING WITH</text><text x="54" y="462" class="mono" font-size="12.5" fill="#c6c4ba">Go · Python · TypeScript · PostgreSQL</text>
 <text x="55" y="500" class="mono" font-size="9" fill="#77766f" letter-spacing="1">THINK CLEARLY · BUILD DELIBERATELY · KEEP ITERATING</text>
 <!-- project focus -->
 <g filter="url(#shadow)">
  <rect x="438" y="88" width="706" height="144" rx="14" class="panel"/>
- <text x="462" y="116" class="mono tiny muted">01 / CURRENTLY BUILDING</text><text x="462" y="154" class="ui white" font-size="29" font-weight="800">AWAITING SIGNAL</text>
- <text x="462" y="178" class="ui muted" font-size="12">10 qualifying commits in one India-local day</text>
- <rect x="462" y="195" width="96" height="22" rx="11" fill="#26352b"/><circle cx="475" cy="206" r="3" fill="#eda231" class="pulse"/><text x="485" y="210" class="mono" font-size="8" fill="#d2dfd5">WAITING</text>
+ <text x="462" y="116" class="mono tiny muted">01 / CURRENTLY BUILDING</text><text id="project-name" x="462" y="154" class="ui white" font-size="31" font-weight="800">MINICLOUD</text>
+ <text id="project-subtitle" x="462" y="180" class="ui muted" font-size="15">Distributed job execution · Go · PostgreSQL</text>
+ <rect x="462" y="196" width="152" height="24" rx="12" fill="#26352b"/><circle cx="476" cy="208" r="3" fill="#eda231" class="pulse"/><text id="project-status" x="487" y="212" class="mono" font-size="11" fill="#d2dfd5">LATEST PROJECT</text>
  <g class="orbit"><circle cx="1025" cy="160" r="52" fill="none" stroke="#4e4d44" stroke-dasharray="3 7"/><circle cx="1025" cy="160" r="42" fill="none" stroke="#8da697" stroke-width="2" stroke-dasharray="75 190"/><circle cx="1025" cy="118" r="4" fill="#ed3426"/></g>
  <circle cx="1025" cy="160" r="28" fill="#202d25" stroke="#718f7d"/><path d="M1014 160h22m-11 -11v22" stroke="#c6d6ca" stroke-width="2" stroke-linecap="round"/>
- <text x="1105" y="210" class="mono" font-size="8" fill="#aaa99f" text-anchor="end">COORDINATE / EXECUTE / RECOVER</text>
 </g>
 <!-- dashboard cards -->
 <g filter="url(#shadow)" class="float">
