@@ -104,7 +104,6 @@ My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its 
 <div align="center">
 
 <a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
-<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
 
 <sub>TRY IT LIVE: <a href="https://harmoniq-yvun.onrender.com">Harmoniq ↗</a></sub>
 
