@@ -1,0 +1,33 @@
+name: Update open source contributions
+
+on:
+  schedule:
+    - cron: "11 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/open-source.yml"
+      - "scripts/update_open_source.py"
+      - "scripts/profile_data.py"
+      - "projects.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read GitHub and rewrite the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.REPOSITORY_DISCOVERY_TOKEN }}
+        run: python3 scripts/update_open_source.py
+      - name: Commit the list if it changed
+        run: |
+          scripts/commit_and_push.sh "chore: refresh open source contributions" README.md

@@ -1,0 +1,33 @@
+name: Update collaborative projects
+
+on:
+  schedule:
+    - cron: "53 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/collaborative-projects.yml"
+      - "scripts/update_collaborative.py"
+      - "scripts/profile_data.py"
+      - "projects.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collaborative-projects
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read GitHub and rewrite the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.REPOSITORY_DISCOVERY_TOKEN }}
+        run: python3 scripts/update_collaborative.py
+      - name: Commit the list if it changed
+        run: |
+          scripts/commit_and_push.sh "chore: refresh collaborative projects" README.md

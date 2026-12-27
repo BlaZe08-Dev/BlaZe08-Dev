@@ -91,6 +91,7 @@ def main():
     token = os.environ["GITHUB_TOKEN"]
     config = json.loads(Path("projects.json").read_text(encoding="utf-8"))
     projects = {item["name"]: item for item in config["projects"]}
+    default = next(name for name, item in projects.items() if item["repo"] == config["featured"])
 
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     choice = os.environ.get("PROJECT_OVERRIDE", "").strip()
@@ -109,7 +110,7 @@ def main():
         print(f"{name}: {activity[name]['today']} today, {activity[name]['week']} in 7 days")
 
     current, status = choose_project(
-        activity, state.get("manual_override"), state.get("current_project"), config["default"])
+        activity, state.get("manual_override"), state.get("current_project"), default)
     state["current_project"] = current
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=2) + "\n")

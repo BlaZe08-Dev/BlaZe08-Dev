@@ -6,17 +6,18 @@
 
 <br/>
 
+<a href="mailto:neeleshmalakar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8DA697?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Neelesh" /></a>
+<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://img.shields.io/badge/LINKEDIN-ED3426?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/neels_archive/"><img src="https://img.shields.io/badge/INSTAGRAM-8DA697?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
+<a href="https://medium.com/@Neelesh08"><img src="https://img.shields.io/badge/MEDIUM-ED3426?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
+<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://img.shields.io/badge/CREDLY-8DA697?style=for-the-badge&logo=credly&logoColor=black" alt="Credly" /></a>
+<a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-ED3426?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
+
 **Think clearly. Build deliberately. Keep iterating.**
 
 <p>
-  <a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-BlaZe08--Dev-8DA697?style=flat-square&logo=github&logoColor=black" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=BlaZe08-Dev&style=flat-square&color=8DA697&label=PROFILE+VIEWS" alt="Profile views" />
   <a href="https://github.com/BlaZe08-Dev/MiniCloud"><img src="https://img.shields.io/badge/FLAGSHIP-MINICLOUD-8DA697?style=flat-square&logo=go&logoColor=black" alt="Flagship project MiniCloud" /></a>
-</p>
-
-<p>
-  <a href="#-02--project-fieldnotes"><img src="https://img.shields.io/badge/VIEW%20PROJECTS-8DA697?style=for-the-badge" alt="View projects" /></a>
-  <a href="#-05--open-channels"><img src="https://img.shields.io/badge/LET%27S%20CONNECT-ED3426?style=for-the-badge" alt="Let's connect" /></a>
 </p>
 
 <code>AI & DATA SCIENCE</code> &nbsp;·&nbsp; <code>SOFTWARE ENGINEERING</code> &nbsp;·&nbsp; <code>DISTRIBUTED SYSTEMS</code>
@@ -89,49 +90,7 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 </div>
 
-## ⌘ 02 — PROJECT FIELDNOTES
-
-Click any card to open its repository. [MiniCloud](#-01--the-core-system) has its own section above.
-
-### ↳ INDEPENDENT BUILDS
-
-<div align="center">
-
-<a href="https://github.com/BlaZe08-Dev/vista"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/vista.svg" width="410" alt="Vista.js: A React framework with App Router conventions, Server Components and two build engines: webpack and the Rust-backed Flashpack." /></a>
-<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
-<a href="https://github.com/BlaZe08-Dev/Crime-Intel"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/crimeintel.svg" width="410" alt="CrimeIntel: A Linux desktop workspace for investigators: a derived relationship graph, a grounded assistant and a tamper-evident audit log. Synthetic data." /></a>
-<a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
-
-<sub>TRY THEM LIVE: <a href="https://vista-js.vercel.app">Vista.js website ↗</a> · <a href="https://harmoniq-yvun.onrender.com">Harmoniq demo ↗</a></sub>
-
-</div>
-
-### ↳ COLLABORATIVE BUILDS
-
-<sub>Built with teammates. Most of these repositories live in a teammate's account.</sub>
-
-<div align="center">
-
-<a href="https://github.com/BlaZe08-Dev/Where-is-my-bus"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/bustruth.svg" width="410" alt="BusTruth: Audits a city's live bus feed, then gives riders a reliability score for every route and remembers their commute." /></a>
-<a href="https://github.com/raunaksahahere/flakeprint"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/flakeprint.svg" width="410" alt="Flakeprint: Finds tests that fail and then pass on unchanged code, and links every finding to the exact CI runs behind it." /></a>
-<a href="https://github.com/raunaksahahere/kavachPay"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/kavachpay.svg" width="410" alt="Kavach Pay: A simulated UPI app whose risk engine stops a suspicious payment and says why, in English, Hindi or Bengali." /></a>
-<a href="https://github.com/raunaksahahere/webThreatDetection"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/webthreatdetection.svg" width="410" alt="WebThreatDetection: Paste a suspicious link, message, e-mail or QR code and get a risk report where every finding carries its source." /></a>
-<a href="https://github.com/raunaksahahere/LoopSatellite"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/loopsatellite.svg" width="410" alt="LoopSatellite: Tells a pond that shrank because it is April from one that somebody filled in, across the East Kolkata Wetlands." /></a>
-<a href="https://github.com/raunaksahahere/LoopSpill"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/loopspill.svg" width="410" alt="LoopSpill: Finds an oil slick in radar imagery, runs the sea backwards to where it started and ranks the ships that were there." /></a>
-
-<sub>MORE: <a href="https://bustruth.onrender.com">BusTruth live app ↗</a> · <a href="https://github.com/BlaZe08-Dev/flakeprint-frontend">Flakeprint frontend ↗</a></sub>
-
-</div>
-
-### ↳ SMALLER BUILDS
-
-| Project | What it does | Links |
-|:---|:---|:---|
-| **Smart Expense Analyzer** | Turns bank-statement PDFs into categorized transactions and spending charts. React and FastAPI. | [Source](https://github.com/BlaZe08-Dev/Smart-AI-expense-Categorizer) |
-| **Amara** | A responsive lounge and café concept site for Kolkata. | [Source](https://github.com/BlaZe08-Dev/cafe-website) · [Live](https://cafe-website-rust-eight.vercel.app/) |
-| **Salon Website Template** | A salon site set up from one JSON file, with bookings sent to WhatsApp. | [Source](https://github.com/BlaZe08-Dev/salon-demo) · [Live](https://salon-ebon-six.vercel.app) |
-
-## ⬡ 03 — THE ENGINEERING TOOLCHAIN
+## ⬡ 02 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
 
@@ -179,7 +138,7 @@ Click any card to open its repository. [MiniCloud](#-01--the-core-system) has it
 
 </div>
 
-## ▤ 04 — CONTRIBUTION TELEMETRY
+## ▤ 03 — CONTRIBUTION TELEMETRY
 
 <div align="center">
 
@@ -211,18 +170,51 @@ cruise today · 10-week streak · 2,688 contributions
 
 </div>
 
-## ⌁ 05 — OPEN CHANNELS
+## ⌘ 04 — PROJECT SHOWCASE
 
+My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its own section above.
+
+<!-- showcase:start -->
 <div align="center">
 
-<a href="mailto:neeleshmalakar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8DA697?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Neelesh" /></a>
-<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://img.shields.io/badge/LINKEDIN-ED3426?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/neels_archive/"><img src="https://img.shields.io/badge/INSTAGRAM-8DA697?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
-<a href="https://medium.com/@Neelesh08"><img src="https://img.shields.io/badge/MEDIUM-ED3426?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
-<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://img.shields.io/badge/CREDLY-8DA697?style=for-the-badge&logo=credly&logoColor=black" alt="Credly" /></a>
-<a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-ED3426?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
+<a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
+<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
 
-<br/><br/>
+<sub>TRY IT LIVE: <a href="https://harmoniq-yvun.onrender.com">Harmoniq ↗</a></sub>
+
+</div>
+<!-- showcase:end -->
+
+## ⎇ 05 — OPEN SOURCE CONTRIBUTIONS
+
+<!-- open-source:start -->
+**5 merged** across 4 projects · 1 in review
+
+| Project | What I contributed | Status |
+|:---|:---|:---|
+| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | In review |
+| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Add 12-month eligibility timeline with reminders](https://github.com/SynthReaper/Kenri/pull/457) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
+| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Accept fractional numbers in sum() list members](https://github.com/SynthReaper/Kenri/pull/456) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
+| **[AURA](https://github.com/CoderSoham345/Mumbai_commute-disruption)**<br/><sub>Real-time disruption analyzer for Mumbai's suburban trains and BEST buses.</sub> | [Use singular and plural count labels correctly](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/90) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
+| **[Buttress](https://github.com/v3ravani/buttress)**<br/><sub>Keeps a Python codebase to its architecture rules and fixes violations.</sub> | [Honor --dry-run in interactive mode](https://github.com/v3ravani/buttress/pull/164) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
+| **[Vista.js](https://github.com/Mantitup-Org/vista)**<br/><sub>A React framework with Server Components and a Rust-backed build engine.</sub> | [Built-in middleware system](https://github.com/Mantitup-Org/vista/pull/15) | Merged<br/><sub>17&nbsp;Sep&nbsp;2026</sub> |
+<!-- open-source:end -->
+
+## ⚇ 06 — COLLABORATIVE PROJECTS
+
+Built with teammates. My part is counted from each repository's commits and merged pull requests.
+
+<!-- collaborative:start -->
+| Project | What it does | My part |
+|:---|:---|:---|
+| **[BusTruth](https://github.com/BlaZe08-Dev/Where-is-my-bus)** · [Live](https://bustruth.onrender.com) | Audits a city's live bus feed and gives riders a reliability score for every route. | 54&nbsp;commits |
+| **[Flakeprint](https://github.com/raunaksahahere/flakeprint)** | Finds tests that fail and then pass on unchanged code, and links each one to the CI runs behind it. | 10&nbsp;commits<br/>4&nbsp;merged&nbsp;PRs |
+| **[CrimeIntel](https://github.com/BlaZe08-Dev/Crime-Intel)** | A Linux desktop workspace for investigators, with a relationship graph and a tamper-evident audit log. | 28&nbsp;commits |
+| **[Kavach Pay](https://github.com/raunaksahahere/kavachPay)** | A simulated UPI app that stops a suspicious payment and explains why in plain language. | 12&nbsp;commits |
+| **[WebThreatDetection](https://github.com/raunaksahahere/webThreatDetection)** | Checks a suspicious link, message, e-mail or QR code and shows the evidence for every finding. | 1&nbsp;merged&nbsp;PR |
+<!-- collaborative:end -->
+
+<div align="center">
 
 ```bash
 $ echo "Keep building. Keep questioning. Keep engineering."
