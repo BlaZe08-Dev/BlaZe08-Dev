@@ -90,7 +90,34 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 </div>
 
-## ⬡ 02 — THE ENGINEERING TOOLCHAIN
+## ⌘ 02 — PROJECT FIELDNOTES
+
+My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its own section above.
+
+<!-- showcase:start -->
+<div align="center">
+
+<a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
+<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
+
+<sub>TRY IT LIVE: <a href="https://harmoniq-yvun.onrender.com">Harmoniq ↗</a></sub>
+
+</div>
+<!-- showcase:end -->
+
+## ▤ 03 — CONTRIBUTION TELEMETRY
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/contribution-graph.svg" width="100%" alt="Graph of my daily GitHub contributions over the last 30 days, with my all-time commit total" />
+
+<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated telemetry showing GitHub-counted all-time commit contributions, refreshed every six hours" />
+
+<sub>Both are counted from GitHub's contribution data and refresh every six hours.</sub>
+
+</div>
+
+## ⬡ 04 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
 
@@ -106,18 +133,18 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=go,python,c,js,ts&theme=dark" alt="Go, Python, C, JavaScript and TypeScript" />
+<img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,html,css&theme=dark&perline=3" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, HTML and CSS" />
 
 </td>
 <td width="33%" align="center" valign="top">
 
 <strong>02 / APPLICATIONS</strong>
 
-<sub>Web and backend</sub>
+<sub>Web, mobile and backend</sub>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=flask,nextjs,react,nodejs,tailwind&theme=dark" alt="Flask, Next.js, React, Node.js and Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase&theme=dark&perline=3" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter and Firebase" />
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -128,35 +155,17 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,git,github,linux,docker,vscode&theme=dark" alt="PostgreSQL, Git, GitHub, Linux, Docker and VS Code" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,linux,git,github,githubactions,vercel,vscode&theme=dark&perline=3" alt="PostgreSQL, Supabase, Docker, Linux, Git, GitHub, GitHub Actions, Vercel and VS Code" />
 
 </td>
 </tr>
 </table>
 
-<code>GO</code> <code>PYTHON</code> <code>FULL-STACK</code> <code>POSTGRESQL</code> <code>LINUX</code> <code>GIT</code>
+<code>GO</code> <code>PYTHON</code> <code>RUST</code> <code>FULL-STACK</code> <code>POSTGRESQL</code> <code>LINUX</code> <code>GIT</code>
 
 </div>
 
-## ▤ 03 — CONTRIBUTION TELEMETRY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/contribution-graph.svg" width="100%" alt="Graph of my daily GitHub contributions over the last 30 days, with contribution and commit totals" />
-
-<img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/commit-telemetry.svg" width="100%" alt="Animated telemetry showing GitHub-counted all-time commit contributions, refreshed every six hours" />
-
-<sub>Both are counted from GitHub's contribution data and refresh every six hours.</sub>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlaZe08-Dev&layout=compact&hide_border=true&bg_color=10100f&title_color=8DA697&text_color=FAFAF9" alt="Most used languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=BlaZe08-Dev&theme=dark&hide_border=true&background=10100f&ring=8DA697&fire=ED3426&currStreakLabel=8DA697" alt="GitHub contribution streak" />
-
-</div>
-
-### ↳ THE GITHUB KOI
+## ≈ 05 — THE GITHUB KOI
 
 <div align="center">
 
@@ -170,22 +179,7 @@ cruise today · 10-week streak · 2,688 contributions
 
 </div>
 
-## ⌘ 04 — PROJECT SHOWCASE
-
-My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its own section above.
-
-<!-- showcase:start -->
-<div align="center">
-
-<a href="https://github.com/BlaZe08-Dev/Harmoniq"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/harmoniq.svg" width="410" alt="Harmoniq: A music streaming web app with search, a play queue, playlists and a fullscreen player that takes its colours from the artwork." /></a>
-<a href="https://github.com/BlaZe08-Dev/MigrationX"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/projects/migrationx.svg" width="410" alt="MigrationX: Reads a PostgreSQL migration, then runs it in a disposable database to surface lock and rewrite risks before deploy. Early stage." /></a>
-
-<sub>TRY IT LIVE: <a href="https://harmoniq-yvun.onrender.com">Harmoniq ↗</a></sub>
-
-</div>
-<!-- showcase:end -->
-
-## ⎇ 05 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **5 merged** across 4 projects · 1 in review
@@ -200,7 +194,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 | **[Vista.js](https://github.com/Mantitup-Org/vista)**<br/><sub>A React framework with Server Components and a Rust-backed build engine.</sub> | [Built-in middleware system](https://github.com/Mantitup-Org/vista/pull/15) | Merged<br/><sub>17&nbsp;Sep&nbsp;2026</sub> |
 <!-- open-source:end -->
 
-## ⚇ 06 — COLLABORATIVE PROJECTS
+## ⚇ 07 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
