@@ -1,0 +1,34 @@
+name: Update project showcase
+
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/project-showcase.yml"
+      - "scripts/update_showcase.py"
+      - "scripts/profile_data.py"
+      - "scripts/project_card.py"
+      - "projects.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-showcase
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read GitHub and rewrite the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.REPOSITORY_DISCOVERY_TOKEN }}
+        run: python3 scripts/update_showcase.py
+      - name: Commit the list if it changed
+        run: |
+          scripts/commit_and_push.sh "chore: refresh project showcase" README.md assets/projects

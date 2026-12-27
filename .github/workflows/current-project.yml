@@ -20,20 +20,20 @@ on:
         options:
           - auto
           - MiniCloud
-          - Harmoniq
           - MigrationX
+          - Harmoniq
+          - BusTruth
           - CrimeIntel
-          - Vista.js
-          - Smart Expense Analyzer
-          - Amara Café
-          - Salon Website Template
-          - Flakeprint Frontend
           - Flakeprint
           - Kavach Pay
           - WebThreatDetection
-          - LoopSatellite
-          - LoopSpill
-          - BusTruth
+          - Vista.js
+          - AURA
+          - Kenri
+          - Buttress
+          - Morphora
+          - Smart Expense Analyzer
+          - Flakeprint Frontend
 
 permissions:
   contents: write
@@ -71,15 +71,5 @@ jobs:
         run: python scripts/detect_current_project.py
 
       - name: Commit the hero if the project changed
-        shell: bash
         run: |
-          git add assets/profile-hero.svg
-          if git diff --cached --quiet; then
-            echo "The hero is already current."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "chore: update current project"
-          git pull --rebase origin main
-          git push --quiet
+          scripts/commit_and_push.sh "chore: update current project" assets/profile-hero.svg

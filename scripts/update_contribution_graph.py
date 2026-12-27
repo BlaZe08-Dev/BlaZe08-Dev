@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
-"""Draw the last 30 days of GitHub contributions as assets/contribution-graph.svg."""
+"""Draw the last 30 days of GitHub contributions as assets/contribution-graph.svg.
+
+The commit figure is the all-time total. It is read from the counter that
+update_commit_telemetry.py has just refreshed, so the two always agree.
+"""
 import json
 import math
 import os
+import re
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 USERNAME = "BlaZe08-Dev"
 OUTPUT = Path("assets/contribution-graph.svg")
+COUNTER = Path("assets/commit-telemetry.svg")
 DAYS = 30
 
 QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
-      totalCommitContributions
       contributionCalendar { weeks { contributionDays { date contributionCount } } }
     }
   }
@@ -27,7 +32,7 @@ LEFT, RIGHT, TOP, BOTTOM = 64, 968, 142, 344
 
 
 def fetch(token):
-    """Return ([(date, contributions)], commits) for the last DAYS days, today included."""
+    """Return [(date, contributions)] for the last DAYS days, today included."""
     now = datetime.now(timezone.utc)
     first = now.date() - timedelta(days=DAYS - 1)
     body = json.dumps({"query": QUERY, "variables": {
@@ -45,7 +50,14 @@ def fetch(token):
         (date.fromisoformat(day["date"]), day["contributionCount"])
         for week in found["contributionCalendar"]["weeks"] for day in week["contributionDays"]
         if date.fromisoformat(day["date"]) >= first)
-    return days, found["totalCommitContributions"]
+    return days
+
+
+def total_commits():
+    found = re.search(r"<title[^>]*>(\d+) all-time GitHub commits", COUNTER.read_text(encoding="utf-8"))
+    if not found:
+        raise SystemExit(f"No commit total in {COUNTER}")
+    return int(found[1])
 
 
 def axis_step(peak):
@@ -71,7 +83,7 @@ def smooth_path(points):
     return path
 
 
-def render(days, commits=None):
+def render(days, commits):
     counts = [count for _, count in days]
     peak = max(counts)
     step = axis_step(peak)
@@ -81,10 +93,9 @@ def render(days, commits=None):
     line = smooth_path(points)
     label = lambda day: f"{day:%b} {day.day}"
 
-    stats = [(f"{sum(counts):,}", "contributions")]
-    if commits is not None:
-        stats.append((f"{commits:,}", "commits"))
-    stats += [(f"{sum(c > 0 for c in counts)}/{len(days)}", "active days"), (f"{peak:,}", "best day")]
+    stats = [(f"{commits:,}", "total commits"), (f"{sum(counts):,}", "contributions"),
+             (f"{sum(c > 0 for c in counts)}/{len(days)}", "active days"),
+             (f"{peak:,}", "best day")]
 
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
 <title id="t">{sum(counts):,} contributions in the last {len(days)} days</title>
@@ -119,9 +130,9 @@ def render(days, commits=None):
 
 
 def main():
-    days, commits = fetch(os.environ["GITHUB_TOKEN"])
+    days, commits = fetch(os.environ["GITHUB_TOKEN"]), total_commits()
     OUTPUT.write_text(render(days, commits), encoding="utf-8")
-    print(f"{sum(count for _, count in days):,} contributions, {commits:,} of them commits")
+    print(f"{sum(count for _, count in days):,} contributions in {DAYS} days, {commits:,} commits in total")
 
 
 if __name__ == "__main__":
