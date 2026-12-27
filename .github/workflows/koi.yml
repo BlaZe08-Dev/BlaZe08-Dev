@@ -6,8 +6,11 @@ on:
     - cron: "20 0 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/koi.yml"
+      - "scripts/build_koi_pond.py"
+      - "assets/pond-*.png"
 
 permissions:
   contents: write
@@ -24,44 +27,19 @@ jobs:
       - uses: yalongwastaken/git-koi@v1
         with:
           body: white
+          size: 768x256
+          scale: 2
           output-dir: koi
-      - name: Composite the koi over the pond
-        shell: bash
+          readme-path: README.md
+      - name: Put the koi in the pond
         run: |
-          sudo apt-get update
-          sudo apt-get install -y imagemagick python3-pil
-          magick assets/koi-pond.svg -resize 960x420! koi/pond-background.png
-          python3 - <<'PY'
-          from PIL import Image, ImageSequence
-
-          background = Image.open("koi/pond-background.png").convert("RGBA")
-          source = Image.open("koi/koi.gif")
-          frames = []
-          durations = []
-
-          for frame in ImageSequence.Iterator(source):
-              koi = frame.convert("RGBA")
-              canvas = background.copy()
-              x = (canvas.width - koi.width) // 2
-              y = (canvas.height - koi.height) // 2
-              canvas.alpha_composite(koi, (x, y))
-              frames.append(canvas.convert("RGB").convert("P", palette=Image.Palette.ADAPTIVE))
-              durations.append(frame.info.get("duration", source.info.get("duration", 100)))
-
-          frames[0].save(
-              "koi/pond.gif",
-              save_all=True,
-              append_images=frames[1:],
-              duration=durations,
-              loop=0,
-              optimize=False,
-          )
-          PY
+          python3 -m pip install --quiet --break-system-packages "pillow>=11"
+          python3 scripts/build_koi_pond.py
 
       - name: Commit the koi if it changed
         shell: bash
         run: |
-          git add koi/koi.gif koi/pond.gif
+          git add koi/pond.webp README.md
           if git diff --cached --quiet; then
             echo "The koi is unchanged; nothing to commit."
             exit 0

@@ -7,12 +7,13 @@ on:
     paths:
       - ".github/workflows/current-project.yml"
       - "scripts/detect_current_project.py"
+      - "projects.json"
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       project:
-        description: "Choose a project to pin, or select auto to resume commit detection"
+        description: "Choose a project to pin, or auto to follow commits"
         required: true
         type: choice
         default: auto
@@ -23,7 +24,6 @@ on:
           - MigrationX
           - CrimeIntel
           - Vista.js
-          - Business Auditor
           - Smart Expense Analyzer
           - Amara Café
           - Salon Website Template
@@ -32,6 +32,8 @@ on:
           - Kavach Pay
           - WebThreatDetection
           - LoopSatellite
+          - LoopSpill
+          - BusTruth
 
 permissions:
   contents: write
@@ -62,10 +64,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Detect active project internally
+      - name: Show the active project in the hero
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPOSITORY_DISCOVERY_TOKEN: ${{ secrets.REPOSITORY_DISCOVERY_TOKEN }}
           PROJECT_OVERRIDE: ${{ inputs.project }}
         run: python scripts/detect_current_project.py
 
+      - name: Commit the hero if the project changed
+        shell: bash
+        run: |
+          git add assets/profile-hero.svg
+          if git diff --cached --quiet; then
+            echo "The hero is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "chore: update current project"
+          git pull --rebase origin main
+          git push --quiet
