@@ -187,18 +187,32 @@ dart today · 10-week streak · 2,699 contributions
 ## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**5 merged** across 4 projects · 3 in review
+**11 merged** across 8 projects · 3 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Join the chest lock to the hair above it](https://github.com/Arxana04/Morphora/pull/107) | In review |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a new broad except does nothing](https://github.com/NAMAN-VERMA-02/wirecheck/pull/467) | In review |
+| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Stay silent when tests became parametrize cases](https://github.com/NAMAN-VERMA-02/wirecheck/pull/460) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Accept rupee-formatted --budget values](https://github.com/HarshDubey23/SELLABLE/pull/445) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Ruby on Rails support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/114) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a test hides one with the same name](https://github.com/NAMAN-VERMA-02/wirecheck/pull/393) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a real body became a constant return](https://github.com/NAMAN-VERMA-02/wirecheck/pull/390) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Show the result range in conversation pagination](https://github.com/kunalraha-ai/GrowthSent/pull/52) | In review |
-| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a real body became a constant return](https://github.com/NAMAN-VERMA-02/wirecheck/pull/390) | In review |
-| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | In review |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Add 12-month eligibility timeline with reminders](https://github.com/SynthReaper/Kenri/pull/457) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Accept fractional numbers in sum() list members](https://github.com/SynthReaper/Kenri/pull/456) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
 | **[AURA](https://github.com/CoderSoham345/Mumbai_commute-disruption)**<br/><sub>Real-time disruption analyzer for Mumbai's suburban trains and BEST buses.</sub> | [Use singular and plural count labels correctly](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/90) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
+
+<details>
+<summary>2 earlier contributions</summary>
+
+| Project | What I contributed | Status |
+|:---|:---|:---|
 | **[Buttress](https://github.com/v3ravani/buttress)**<br/><sub>Keeps a Python codebase to its architecture rules and fixes violations.</sub> | [Honor --dry-run in interactive mode](https://github.com/v3ravani/buttress/pull/164) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
 | **[Vista.js](https://github.com/Mantitup-Org/vista)**<br/><sub>A React framework with Server Components and a Rust-backed build engine.</sub> | [Built-in middleware system](https://github.com/Mantitup-Org/vista/pull/15) | Merged<br/><sub>17&nbsp;Sep&nbsp;2026</sub> |
+
+</details>
 <!-- open-source:end -->
 
 ## ⚇ 08 — COLLABORATIVE PROJECTS
