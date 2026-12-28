@@ -187,10 +187,12 @@ cruise today · 10-week streak · 2,688 contributions
 ## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**5 merged** across 4 projects · 1 in review
+**5 merged** across 4 projects · 3 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Show the result range in conversation pagination](https://github.com/kunalraha-ai/GrowthSent/pull/52) | In review |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a real body became a constant return](https://github.com/NAMAN-VERMA-02/wirecheck/pull/390) | In review |
 | **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | In review |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Add 12-month eligibility timeline with reminders](https://github.com/SynthReaper/Kenri/pull/457) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Accept fractional numbers in sum() list members](https://github.com/SynthReaper/Kenri/pull/456) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
