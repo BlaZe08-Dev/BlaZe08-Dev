@@ -187,12 +187,12 @@ dart today · 10-week streak · 2,699 contributions
 ## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**11 merged** across 8 projects · 3 in review
+**13 merged** across 8 projects · 1 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
-| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Join the chest lock to the hair above it](https://github.com/Arxana04/Morphora/pull/107) | In review |
-| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a new broad except does nothing](https://github.com/NAMAN-VERMA-02/wirecheck/pull/467) | In review |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a new broad except does nothing](https://github.com/NAMAN-VERMA-02/wirecheck/pull/467) | Merged<br/><sub>29&nbsp;Dec&nbsp;2026</sub> |
+| **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Join the chest lock to the hair above it](https://github.com/Arxana04/Morphora/pull/107) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Stay silent when tests became parametrize cases](https://github.com/NAMAN-VERMA-02/wirecheck/pull/460) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Accept rupee-formatted --budget values](https://github.com/HarshDubey23/SELLABLE/pull/445) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
