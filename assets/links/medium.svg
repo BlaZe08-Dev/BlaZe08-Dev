@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="92" viewBox="0 0 164 92" role="img" aria-label="Medium: What I write">
+<rect x="1" y="1" width="162" height="90" rx="10" fill="#10100f" stroke="#4e4d44" stroke-width="1.500"/>
+<g transform="translate(16 13) scale(.92)" fill="none" stroke="#8da697" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L5 15.500L16 4.500Q17 3.500 18 4.500L19.500 6Q20.500 7 19.500 8L8.500 19ZM14 6.500L17.500 10"/></g>
+<g font-family="-apple-system,'Segoe UI',Inter,Arial,sans-serif"><text x="16" y="57" font-size="15.500" font-weight="700" fill="#fafaf9">Medium</text><text x="16" y="76" font-size="13" fill="#aaa99f">What I write</text></g>
+</svg>

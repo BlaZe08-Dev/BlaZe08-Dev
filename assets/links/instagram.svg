@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="92" viewBox="0 0 164 92" role="img" aria-label="Instagram: Personal">
+<rect x="1" y="1" width="162" height="90" rx="10" fill="#10100f" stroke="#4e4d44" stroke-width="1.500"/>
+<g transform="translate(16 13) scale(.92)" fill="none" stroke="#8da697" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><rect x="3.500" y="6" width="17" height="13" rx="3"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8.500 6L9.500 4H14.500L15.500 6"/></g>
+<g font-family="-apple-system,'Segoe UI',Inter,Arial,sans-serif"><text x="16" y="57" font-size="15.500" font-weight="700" fill="#fafaf9">Instagram</text><text x="16" y="76" font-size="13" fill="#aaa99f">Personal</text></g>
+</svg>

@@ -27,31 +27,29 @@ I'm **Neelesh Malakar**, an AI & Data Science undergraduate who enjoys building 
 
 My interests sit at the intersection of **backend engineering, distributed systems, full-stack development and applied AI**. I learn by shipping projects, investigating failure modes and improving the architecture—not just by collecting frameworks.
 
-| CURRENT INTERESTS | HOW I APPROACH BUILDING |
-|:---|:---|
-| Distributed systems & backend architecture | Understand the constraints before choosing the design |
-| AI integration & developer tooling | Use AI where it adds measurable value |
-| Full-stack applications | Build complete workflows, not disconnected screens |
-| Systems thinking & reliability | Test assumptions, document trade-offs and learn from failures |
+<div align="center">
+
+<a href="mailto:neeleshmalakar@gmail.com"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/links/email.svg" width="164" alt="Email: Write to me" /></a>
+<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/links/linkedin.svg" width="164" alt="LinkedIn: Work profile" /></a>
+<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/links/credly.svg" width="164" alt="Credly: Certificates" /></a>
+<a href="https://medium.com/@Neelesh08"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/links/medium.svg" width="164" alt="Medium: What I write" /></a>
+<a href="https://www.instagram.com/neels_archive/"><img src="https://raw.githubusercontent.com/BlaZe08-Dev/BlaZe08-Dev/main/assets/links/instagram.svg" width="164" alt="Instagram: Personal" /></a>
+
+</div>
+
+<table>
+<tr><th width="340" align="left">CURRENT INTERESTS</th><th width="450" align="left">HOW I APPROACH BUILDING</th></tr>
+<tr><td>Distributed systems &amp; backend architecture</td><td>Understand the constraints before choosing the design</td></tr>
+<tr><td>AI integration &amp; developer tooling</td><td>Use AI where it adds measurable value</td></tr>
+<tr><td>Full-stack applications</td><td>Build complete workflows, not disconnected screens</td></tr>
+<tr><td>Systems thinking &amp; reliability</td><td>Test assumptions, document trade-offs and learn from failures</td></tr>
+</table>
 
 <blockquote>
   <strong>My engineering principle:</strong> Don't just make it work. Understand why it works, where it breaks, and what it takes to make it dependable.
 </blockquote>
 
-## ⌁ 01 — OPEN CHANNELS
-
-<div align="center">
-
-<a href="mailto:neeleshmalakar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8DA697?style=for-the-badge&logo=gmail&logoColor=black" alt="Email Neelesh" /></a>
-<a href="https://www.linkedin.com/in/neeleshmalakar/"><img src="https://img.shields.io/badge/LINKEDIN-ED3426?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/neels_archive/"><img src="https://img.shields.io/badge/INSTAGRAM-8DA697?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
-<a href="https://medium.com/@Neelesh08"><img src="https://img.shields.io/badge/MEDIUM-ED3426?style=for-the-badge&logo=medium&logoColor=black" alt="Medium" /></a>
-<a href="https://www.credly.com/users/neelesh-malakar"><img src="https://img.shields.io/badge/CREDLY-8DA697?style=for-the-badge&logo=credly&logoColor=black" alt="Credly" /></a>
-<a href="https://github.com/BlaZe08-Dev"><img src="https://img.shields.io/badge/GITHUB-ED3426?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" /></a>
-
-</div>
-
-## ◉ 02 — THE CORE SYSTEM
+## ◉ 01 — THE CORE SYSTEM
 
 <div align="center">
 
@@ -96,9 +94,9 @@ My interests sit at the intersection of **backend engineering, distributed syste
 
 </div>
 
-## ⌘ 03 — PROJECT FIELDNOTES
+## ⌘ 02 — PROJECT FIELDNOTES
 
-My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its own section above.
+My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its own section above.
 
 <!-- showcase:start -->
 <div align="center">
@@ -110,7 +108,7 @@ My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its 
 </div>
 <!-- showcase:end -->
 
-## ▤ 04 — CONTRIBUTION TELEMETRY
+## ▤ 03 — CONTRIBUTION TELEMETRY
 
 <div align="center">
 
@@ -122,7 +120,7 @@ My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its 
 
 </div>
 
-## ⬡ 05 — THE ENGINEERING TOOLCHAIN
+## ⬡ 04 — THE ENGINEERING TOOLCHAIN
 
 <div align="center">
 
@@ -170,7 +168,7 @@ My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its 
 
 </div>
 
-## ≈ 06 — THE GITHUB KOI
+## ≈ 05 — THE GITHUB KOI
 
 <div align="center">
 
@@ -184,7 +182,7 @@ cruise today · 11-week streak · 2,734 contributions
 
 </div>
 
-## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **16 merged** across 10 projects · 2 in review
@@ -219,7 +217,7 @@ cruise today · 11-week streak · 2,734 contributions
 </details>
 <!-- open-source:end -->
 
-## ⚇ 08 — COLLABORATIVE PROJECTS
+## ⚇ 07 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
