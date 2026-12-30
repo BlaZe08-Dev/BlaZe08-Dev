@@ -177,7 +177,7 @@ My best solo work. [MiniCloud](#-02--the-core-system), my main project, has its 
 <img src="koi/pond.webp" width="100%" alt="Pixel-art koi swimming through a teal pond with lily pads, lotus flowers, reeds and stones, redrawn nightly from my public GitHub activity" />
 
 <!-- koi-line:start -->
-surface feeding today · 11-week streak · 2,725 contributions
+cruise today · 11-week streak · 2,734 contributions
 <!-- koi-line:end -->
 
 <sub>My activity sets its size, my languages set its colours, and a long streak unlocks its full form. Drawn nightly by <a href="https://github.com/yalongwastaken/git-koi">GitKoi</a>.</sub>
