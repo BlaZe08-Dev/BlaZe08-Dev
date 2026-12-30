@@ -185,12 +185,15 @@ cruise today · 11-week streak · 2,734 contributions
 ## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**16 merged** across 10 projects · 2 in review
+**17 merged** across 10 projects · 4 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Propagate proven loop-control updates through local helper calls](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/337) | In review |
+| **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Add update, complete and cancel to ACP checkout sessions](https://github.com/HarshDubey23/SELLABLE/pull/539) | Merged<br/><sub>30&nbsp;Dec&nbsp;2026</sub> |
+| **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Model exception suppression by source-defined context managers](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/336) | In review |
+| **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Easily save…</sub> | [Cover the full database migration from version 5 to 12](https://github.com/ShashankS1011/Annapurna/pull/455) | In review |
 | **[Zorv](https://github.com/ishaanvaish06/Zorv)**<br/><sub>Zorv is a local-first, end-to-end encrypted P2P collaborative code and Markdown…</sub> | [Parse Markdown preview in a Web Worker](https://github.com/ishaanvaish06/Zorv/pull/192) | Merged<br/><sub>30&nbsp;Dec&nbsp;2026</sub> |
-| **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Add update, complete and cancel to ACP checkout sessions](https://github.com/HarshDubey23/SELLABLE/pull/539) | In review |
 | **[CivicPulse](https://github.com/CoderSoham345/CivicPulse)**<br/><sub>CivicPulse is an open-source, map-first hyperlocal civic intelligence dashboard…</sub> | [Add copy-link share button to Incident Inspector](https://github.com/CoderSoham345/CivicPulse/pull/30) | Merged<br/><sub>29&nbsp;Dec&nbsp;2026</sub> |
 | **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Add a per-item price cap to missions (--max-item-price)](https://github.com/HarshDubey23/SELLABLE/pull/506) | Merged<br/><sub>29&nbsp;Dec&nbsp;2026</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a new broad except does nothing](https://github.com/NAMAN-VERMA-02/wirecheck/pull/467) | Merged<br/><sub>29&nbsp;Dec&nbsp;2026</sub> |
@@ -198,15 +201,15 @@ cruise today · 11-week streak · 2,734 contributions
 | **[Morphora](https://github.com/Arxana04/Morphora)**<br/><sub>Create and customize 3D anime characters in the browser.</sub> | [Give two side tails their own hair pieces](https://github.com/Arxana04/Morphora/pull/102) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Stay silent when tests became parametrize cases](https://github.com/NAMAN-VERMA-02/wirecheck/pull/460) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Accept rupee-formatted --budget values](https://github.com/HarshDubey23/SELLABLE/pull/445) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
-| **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Ruby on Rails support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/114) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
-| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a test hides one with the same name](https://github.com/NAMAN-VERMA-02/wirecheck/pull/393) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
-| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a real body became a constant return](https://github.com/NAMAN-VERMA-02/wirecheck/pull/390) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 
 <details>
-<summary>6 earlier contributions</summary>
+<summary>9 earlier contributions</summary>
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Ruby on Rails support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/114) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a test hides one with the same name](https://github.com/NAMAN-VERMA-02/wirecheck/pull/393) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when a real body became a constant return](https://github.com/NAMAN-VERMA-02/wirecheck/pull/390) | Merged<br/><sub>28&nbsp;Dec&nbsp;2026</sub> |
 | **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Show the result range in conversation pagination](https://github.com/kunalraha-ai/GrowthSent/pull/52) | In review |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Add 12-month eligibility timeline with reminders](https://github.com/SynthReaper/Kenri/pull/457) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
 | **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Accept fractional numbers in sum() list members](https://github.com/SynthReaper/Kenri/pull/456) | Merged<br/><sub>27&nbsp;Dec&nbsp;2026</sub> |
