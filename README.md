@@ -185,15 +185,15 @@ cruise today · 11-week streak · 2,753 contributions
 ## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**21 merged** across 13 projects · 3 in review
+**22 merged** across 13 projects · 2 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Rust web backend support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/165) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Show the result range in conversation pagination](https://github.com/kunalraha-ai/GrowthSent/pull/52) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Propagate proven loop-control updates through local helper calls](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/337) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Model exception suppression by source-defined context managers](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/336) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[agentleak](https://github.com/Mayanknishad9/agentleak)**<br/><sub>Find the API keys your AI coding agent saved to disk, and wipe them. Scans…</sub> | [Read UTF-16 logs without a byte order mark](https://github.com/Mayanknishad9/agentleak/pull/133) | In review |
-| **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Rust web backend support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/165) | In review |
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Model implicit async iteration and context manager exceptions](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/350) | In review |
 | **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Easily save…</sub> | [Cover the full database migration from version 5 to 12](https://github.com/ShashankS1011/Annapurna/pull/455) | Merged<br/><sub>30&nbsp;Dec&nbsp;2026</sub> |
 | **[SELLABLE](https://github.com/HarshDubey23/SELLABLE)**<br/><sub>Check whether an AI agent can buy from your online store. Also tests shopping…</sub> | [Add update, complete and cancel to ACP checkout sessions](https://github.com/HarshDubey23/SELLABLE/pull/539) | Merged<br/><sub>30&nbsp;Dec&nbsp;2026</sub> |
