@@ -185,28 +185,36 @@ cruise today · 11-week streak · 2,773 contributions
 ## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**29 merged** across 15 projects · 3 in review
+**36 merged** across 20 projects · 4 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[polyspan](https://github.com/GEARdHAX/polyspan)**<br/><sub>A flexible email automation platform that connects Gmail, Google Sheets, and…</sub> | [Add lead discovery design note and threat model](https://github.com/GEARdHAX/polyspan/pull/83) | In review |
+| **[knault](https://github.com/mohdaffan01/knault)**<br/><sub>Turn PDFs and large text into a simple interactive graph, with separate .md…</sub> | [Add keyboard navigation to the knowledge graph](https://github.com/mohdaffan01/knault/pull/77) | In review |
+| **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Reject unsupported audit query filters](https://github.com/Bappaditya-kuilya/ScopeGate/pull/136) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Enforce max\_body\_bytes on the streamed body](https://github.com/Bappaditya-kuilya/ScopeGate/pull/140) | In review |
+| **[Blink](https://github.com/francescaClementine/Blink)**<br/><sub>Minimal 20-20-20 eye break reminder for X11/XFCE — C11, GTK3, full-screen…</sub> | [Prepare for F-Droid release](https://github.com/francescaClementine/Blink/pull/51) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[ViLok](https://github.com/sazid63/ViLok)**<br/><sub>ViLok (Vibe-Locker) is my own lightweight, security-first programming language…</sub> | [Bounded exact Kronecker product prototype](https://github.com/sazid63/ViLok/pull/418) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[kartuli](https://github.com/anipiro/kartuli)**<br/><sub>Small tools for Georgian text: transliteration, search across alphabets…</sub> | [Add moneyToWords for lari and tetri](https://github.com/anipiro/kartuli/pull/68) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Easily save…</sub> | [Cover missing receiver and reminder cases](https://github.com/ShashankS1011/Annapurna/pull/562) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence)**<br/><sub>Behavior-aware smart link shortener with adaptive routing, visitor analytics…</sub> | [Enforce free plan expiry limit when updating links](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/280) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+| **[LeadOrbit](https://github.com/Kuldeeep18/LeadOrbit)** | [Let members and managers change their password in settings](https://github.com/Kuldeeep18/LeadOrbit/pull/1029) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Check names after a dotted module import](https://github.com/NAMAN-VERMA-02/wirecheck/pull/537) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Report await on a function that is not async](https://github.com/NAMAN-VERMA-02/wirecheck/pull/535) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
+
+<details>
+<summary>28 earlier contributions</summary>
+
+| Project | What I contributed | Status |
+|:---|:---|:---|
 | **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Add approval filters and return the failed audit report](https://github.com/Bappaditya-kuilya/ScopeGate/pull/131) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Filter project cards by name or website](https://github.com/kunalraha-ai/GrowthSent/pull/108) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
-| **[Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence)**<br/><sub>Behavior-aware smart link shortener with adaptive routing, visitor analytics…</sub> | [Enforce free plan expiry limit when updating links](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/280) | In review |
-| **[LeadOrbit](https://github.com/Kuldeeep18/LeadOrbit)** | [Let members and managers change their password in settings](https://github.com/Kuldeeep18/LeadOrbit/pull/1029) | In review |
 | **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add a Django and DRF eval app with graders](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/190) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[agentleak](https://github.com/Mayanknishad9/agentleak)**<br/><sub>Find the API keys your AI coding agent saved to disk, and wipe them. Scans…</sub> | [Read UTF-16 logs without a byte order mark](https://github.com/Mayanknishad9/agentleak/pull/133) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[NestNAS](https://github.com/Saransh-Jainbu/NestNAS)**<br/><sub>Self-hosted NAS and private cloud in one small Go program. Turn a laptop, old…</sub> | [Add Play Store icon, feature graphic and phone screenshots](https://github.com/Saransh-Jainbu/NestNAS/pull/149) | In review |
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Model implicit async iteration and context manager exceptions](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/350) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[fullstack-audit-skill](https://github.com/Kuldeeep18/fullstack-audit-skill)**<br/><sub>Claude skill that finds evidence-backed security vulnerabilities and frontend…</sub> | [Add Rust web backend support](https://github.com/Kuldeeep18/fullstack-audit-skill/pull/165) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[GrowthSent](https://github.com/kunalraha-ai/GrowthSent)**<br/><sub>Open-source customer support and business email infrastructure for founders and…</sub> | [Show the result range in conversation pagination](https://github.com/kunalraha-ai/GrowthSent/pull/52) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
-
-<details>
-<summary>20 earlier contributions</summary>
-
-| Project | What I contributed | Status |
-|:---|:---|:---|
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Propagate proven loop-control updates through local helper calls](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/337) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[pycode-intelligence-workbench](https://github.com/KartikeyG-world/pycode-intelligence-workbench)**<br/><sub>A Python code intelligence workbench for explainable time and space complexity…</sub> | [Model exception suppression by source-defined context managers](https://github.com/KartikeyG-world/pycode-intelligence-workbench/pull/336) | Merged<br/><sub>31&nbsp;Dec&nbsp;2026</sub> |
 | **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Easily save…</sub> | [Cover the full database migration from version 5 to 12](https://github.com/ShashankS1011/Annapurna/pull/455) | Merged<br/><sub>30&nbsp;Dec&nbsp;2026</sub> |
