@@ -31,13 +31,13 @@ GROUPS = [
 ]
 
 WIDTH, HEIGHT = 1200, 603  # same height as the GitBuddy card when shown at 59% next to 40%
-EDGE, GAP, KEY_HEIGHT, ROW = 30, 12, 76, 94
+EDGE, GAP, KEY_HEIGHT, ROW = 18, 10, 84, 97
 FONT = 'font-family="Inter,\'Segoe UI\',Arial,sans-serif"'
 
 
 def key(x, y, width, top, side):
     shape = f'x="{x:.1f}" width="{width:.1f}" height="{KEY_HEIGHT}" rx="16"'
-    return (f'<rect {shape} y="{y + 11}" fill="{side}"/>'
+    return (f'<rect {shape} y="{y + 8}" fill="{side}"/>'
             f'<rect {shape} y="{y}" fill="{top}" stroke="#fff" stroke-opacity=".13" stroke-width="2"/>')
 
 
@@ -57,20 +57,20 @@ def build():
     for g, (name, about, colour, side, tools) in enumerate(GROUPS):
         half = (len(tools) + 1) // 2
         for r, row in enumerate((tools[:half], tools[half:])):
-            y = 26 + (g * 2 + r) * ROW
-            label_width = 340 if r == 0 else 268  # the difference staggers the rows
+            y = 15 + (g * 2 + r) * ROW
+            label_width = 300 if r == 0 else 258  # the difference staggers the rows
             if r == 0:
                 parts.append(key(EDGE, y, label_width, colour, side))
-                parts.append(f'<text x="{EDGE + 24}" y="{y + 48}" {FONT} font-weight="700" font-size="29" fill="#10100f">{escape(name)}</text>')
+                parts.append(f'<text x="{EDGE + 24}" y="{y + 54}" {FONT} font-weight="700" font-size="35" fill="#10100f">{escape(name)}</text>')
             else:
                 parts.append(key(EDGE, y, label_width, "#1d1d1b", "#0a0a0a"))
-                parts.append(f'<text x="{EDGE + 22}" y="{y + 46}" {FONT} font-size="20" fill="#aaa99f">{escape(about)}</text>')
+                parts.append(f'<text x="{EDGE + 15}" y="{y + 50}" {FONT} font-size="21" fill="#aaa99f">{escape(about)}</text>')
             x = EDGE + label_width + GAP
             width = (WIDTH - EDGE - x - GAP * (len(row) - 1)) / max(len(row), 1)
             for file, label in row:
                 parts.append(key(x, y, width, "#2a2a27", "#0c0c0b"))
-                parts.append(icon(file, x + (width - 42) / 2, y + 6, 42))
-                parts.append(f'<text x="{x + width / 2:.1f}" y="{y + 67}" text-anchor="middle" {FONT} font-weight="500" font-size="20" fill="#f1f0ea">{escape(label)}</text>')
+                parts.append(icon(file, x + (width - 48) / 2, y + 6, 48))
+                parts.append(f'<text x="{x + width / 2:.1f}" y="{y + 75}" text-anchor="middle" {FONT} font-weight="500" font-size="25" fill="#f1f0ea">{escape(label)}</text>')
                 x += width + GAP
     OUT.write_text("\n".join(parts) + "\n</svg>\n", encoding="utf-8")
 
