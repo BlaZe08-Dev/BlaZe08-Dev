@@ -4,13 +4,19 @@ To add a tool: save its icon from https://github.com/tandpfun/skill-icons (MIT)
 in assets/toolchain/, add a line to GROUPS, then run
     python3 scripts/build_toolchain.py
 Each group fills two rows of keys, and the keys resize to fit.
+
+Tool names use JetBrains Mono (SIL Open Font License). Its letter shapes are in
+assets/toolchain/font.json, so nobody needs the font installed to see it.
 """
 import base64
+import json
 from html import escape
 from pathlib import Path
 
 ICONS = Path("assets/toolchain")
 OUT = Path("assets/toolchain.svg")
+NAME_FONT = json.loads((ICONS / "font.json").read_text(encoding="utf-8"))
+NAME_SIZE = 24
 
 # (name, description, key colour, key edge colour, [(icon file, label), ...])
 GROUPS = [
@@ -46,6 +52,21 @@ def icon(name, x, y, size):
     return f'<image href="data:image/svg+xml;base64,{data}" x="{x:.1f}" y="{y}" width="{size}" height="{size}"/>'
 
 
+def name_shape(text, centre, baseline, room):
+    """Draw a tool name as shapes, so its font looks the same on every device."""
+    glyphs = NAME_FONT["glyphs"]
+    length = sum(glyphs[c][0] for c in text)
+    scale = min(NAME_SIZE / NAME_FONT["unitsPerEm"], room / length)
+    x, shapes = 0, []
+    for c in text:
+        advance, path = glyphs[c]
+        if path:
+            shapes.append(f'<path transform="translate({x:g})" d="{path}"/>')
+        x += advance
+    return (f'<g fill="#f1f0ea" transform="translate({centre - length * scale / 2:.2f} {baseline}) '
+            f'scale({scale:.5f} {-scale:.5f})">{"".join(shapes)}</g>')
+
+
 def build():
     everything = "; ".join(f"{g[0]}: {', '.join(label for _, label in g[4])}" for g in GROUPS)
     parts = [
@@ -70,7 +91,7 @@ def build():
             for file, label in row:
                 parts.append(key(x, y, width, "#2a2a27", "#0c0c0b"))
                 parts.append(icon(file, x + (width - 48) / 2, y + 6, 48))
-                parts.append(f'<text x="{x + width / 2:.1f}" y="{y + 75}" text-anchor="middle" {FONT} font-weight="500" font-size="25" fill="#f1f0ea">{escape(label)}</text>')
+                parts.append(name_shape(label, x + width / 2, y + 75, width - 16))
                 x += width + GAP
     OUT.write_text("\n".join(parts) + "\n</svg>\n", encoding="utf-8")
 
