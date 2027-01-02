@@ -133,17 +133,17 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 <strong>01 / LANGUAGES</strong><br/>
 <sub>Core programming</sub>
 
-<img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,bash,html,css&theme=dark&perline=5" width="260" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML and CSS" />
+<p><img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,bash,html,css&theme=dark&perline=5" width="260" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML and CSS" /></p>
 
 <strong>02 / APPLICATIONS</strong><br/>
 <sub>Web, mobile and backend</sub>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase,supabase&theme=dark&perline=5" width="260" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter, Firebase and Supabase" />
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase,supabase&theme=dark&perline=5" width="260" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter, Firebase and Supabase" /></p>
 
 <strong>03 / SYSTEMS & TOOLS</strong><br/>
 <sub>Data, testing and workflow</sub>
 
-<img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,githubactions,vercel,vscode,sklearn,vitest&theme=dark&perline=5" width="260" alt="PostgreSQL, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, VS Code, scikit-learn and Vitest" />
+<p><img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,githubactions,vercel,vscode,sklearn,vitest&theme=dark&perline=5" width="260" alt="PostgreSQL, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, VS Code, scikit-learn and Vitest" /></p>
 
 </td>
 <td width="55%" align="center" valign="middle">
@@ -172,11 +172,7 @@ cruise today · 11-week streak · 2,806 contributions
 
 </div>
 
-## ⎇ 06 — GITBUDDY
-
-[![GitBuddy rank](https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev)](https://gitbuddy-project.vercel.app/leaderboard)
-
-## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **38 merged** across 21 projects · 5 in review
@@ -236,7 +232,7 @@ cruise today · 11-week streak · 2,806 contributions
 </details>
 <!-- open-source:end -->
 
-## ⚇ 08 — COLLABORATIVE PROJECTS
+## ⚇ 07 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
