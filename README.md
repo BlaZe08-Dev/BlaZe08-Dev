@@ -128,37 +128,27 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="45%" align="center" valign="middle">
 
-<strong>01 / LANGUAGES</strong>
-
+<strong>01 / LANGUAGES</strong><br/>
 <sub>Core programming</sub>
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,bash,html,css&theme=dark&perline=5" width="260" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML and CSS" />
 
-<img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,html,css&theme=dark&perline=3" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, HTML and CSS" />
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<strong>02 / APPLICATIONS</strong>
-
+<strong>02 / APPLICATIONS</strong><br/>
 <sub>Web, mobile and backend</sub>
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase,supabase&theme=dark&perline=5" width="260" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter, Firebase and Supabase" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase&theme=dark&perline=3" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter and Firebase" />
+<strong>03 / SYSTEMS & TOOLS</strong><br/>
+<sub>Data, testing and workflow</sub>
+
+<img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,githubactions,vercel,vscode,sklearn,vitest&theme=dark&perline=5" width="260" alt="PostgreSQL, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, VS Code, scikit-learn and Vitest" />
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="55%" align="center" valign="middle">
 
-<strong>03 / SYSTEMS & TOOLS</strong>
-
-<sub>Data and workflow</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,linux,git,github,githubactions,vercel,vscode&theme=dark&perline=3" alt="PostgreSQL, Supabase, Docker, Linux, Git, GitHub, GitHub Actions, Vercel and VS Code" />
+<a href="https://gitbuddy-project.vercel.app/leaderboard"><img src="https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev" width="480" alt="My GitBuddy card with my current rank, Pulse score, pull requests, commits and badges" /></a>
 
 </td>
 </tr>
