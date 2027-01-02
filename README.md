@@ -149,28 +149,37 @@ cruise today · 11-week streak · 2,806 contributions
 ## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
-**38 merged** across 21 projects · 5 in review
+**47 merged** across 24 projects · 5 in review
 
 | Project | What I contributed | Status |
 |:---|:---|:---|
+| **[LiiV](https://github.com/AkshadGiri/LiiV)**<br/><sub>LiiV (Life Intelligence &amp; Integration Vault) is a personal data intelligence…</sub> | [Add Send again for failed webhook deliveries](https://github.com/AkshadGiri/LiiV/pull/31) | In review |
+| **[AURA](https://github.com/CoderSoham345/Mumbai_commute-disruption)**<br/><sub>Real-time disruption analyzer for Mumbai's suburban trains and BEST buses.</sub> | [Add Copy Link to the station inspector](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/322) | In review |
+| **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Refresh stale line refs and review instructions](https://github.com/Bappaditya-kuilya/ScopeGate/pull/174) | In review |
+| **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Save recipes…</sub> | [Import recipe from a PDF file](https://github.com/ShashankS1011/Annapurna/pull/591) | In review |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Report duplicate Django urlpatterns path](https://github.com/NAMAN-VERMA-02/wirecheck/pull/787) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Warn when code renders a deleted template (WC203)](https://github.com/NAMAN-VERMA-02/wirecheck/pull/780) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[Sagad](https://github.com/ArulSrivastva/Sagad)** | [Add cloudflare dns connector](https://github.com/ArulSrivastva/Sagad/pull/221) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[AI-Context-Companion](https://github.com/vib3withsimran/AI-Context-Companion)**<br/><sub>Never lose your AI workflow. Seamlessly preserve context, code, decisions, and…</sub> | [Stop repeated captures from raising file versions](https://github.com/vib3withsimran/AI-Context-Companion/pull/245) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[AI-Context-Companion](https://github.com/vib3withsimran/AI-Context-Companion)**<br/><sub>Never lose your AI workflow. Seamlessly preserve context, code, decisions, and…</sub> | [Stop idle chat scans from retriggering the observer](https://github.com/vib3withsimran/AI-Context-Companion/pull/246) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Decide in-list checks when some values are unknown](https://github.com/SynthReaper/Kenri/pull/684) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Check expression depth in every parser function](https://github.com/SynthReaper/Kenri/pull/683) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+| **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Enforce max\_body\_bytes on the streamed body](https://github.com/Bappaditya-kuilya/ScopeGate/pull/140) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
+
+<details>
+<summary>40 earlier contributions</summary>
+
+| Project | What I contributed | Status |
+|:---|:---|:---|
+| **[polyspan](https://github.com/GEARdHAX/polyspan)**<br/><sub>A flexible email automation platform that connects Gmail, Google Sheets, and…</sub> | [Add lead discovery design note and threat model](https://github.com/GEARdHAX/polyspan/pull/83) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
 | **[knault](https://github.com/mohdaffan01/knault)**<br/><sub>Turn PDFs and large text into a simple interactive graph, with separate .md…</sub> | [Add keyboard navigation to the knowledge graph](https://github.com/mohdaffan01/knault/pull/77) | Merged<br/><sub>2&nbsp;Jan&nbsp;2027</sub> |
 | **[ViLok](https://github.com/sazid63/ViLok)**<br/><sub>ViLok (Vibe-Locker) is my own lightweight, security-first programming language…</sub> | [Add exact polynomial interpolation prototype](https://github.com/sazid63/ViLok/pull/493) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
-| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Decide in-list checks when some values are unknown](https://github.com/SynthReaper/Kenri/pull/684) | In review |
-| **[Kenri](https://github.com/SynthReaper/Kenri)**<br/><sub>A public benefits directory with private eligibility checks.</sub> | [Check expression depth in every parser function](https://github.com/SynthReaper/Kenri/pull/683) | In review |
-| **[polyspan](https://github.com/GEARdHAX/polyspan)**<br/><sub>A flexible email automation platform that connects Gmail, Google Sheets, and…</sub> | [Add lead discovery design note and threat model](https://github.com/GEARdHAX/polyspan/pull/83) | In review |
 | **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Reject unsupported audit query filters](https://github.com/Bappaditya-kuilya/ScopeGate/pull/136) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
-| **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)**<br/><sub>Least-privilege MCP gateway for AI agents (Rust): Cedar policy, Biscuit…</sub> | [Enforce max\_body\_bytes on the streamed body](https://github.com/Bappaditya-kuilya/ScopeGate/pull/140) | In review |
 | **[Blink](https://github.com/francescaClementine/Blink)**<br/><sub>Minimal 20-20-20 eye break reminder for X11/XFCE — C11, GTK3, full-screen…</sub> | [Prepare for F-Droid release](https://github.com/francescaClementine/Blink/pull/51) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[ViLok](https://github.com/sazid63/ViLok)**<br/><sub>ViLok (Vibe-Locker) is my own lightweight, security-first programming language…</sub> | [Bounded exact Kronecker product prototype](https://github.com/sazid63/ViLok/pull/418) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[kartuli](https://github.com/anipiro/kartuli)**<br/><sub>Small tools for Georgian text: transliteration, search across alphabets…</sub> | [Add moneyToWords for lari and tetri](https://github.com/anipiro/kartuli/pull/68) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[Annapurna](https://github.com/ShashankS1011/Annapurna)**<br/><sub>Your private, ad free Android recipe vault and kitchen assistant. Save recipes…</sub> | [Cover missing receiver and reminder cases](https://github.com/ShashankS1011/Annapurna/pull/562) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence)**<br/><sub>Behavior-aware smart link shortener with adaptive routing, visitor analytics…</sub> | [Enforce free plan expiry limit when updating links](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/280) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
-
-<details>
-<summary>31 earlier contributions</summary>
-
-| Project | What I contributed | Status |
-|:---|:---|:---|
 | **[LeadOrbit](https://github.com/Kuldeeep18/LeadOrbit)** | [Let members and managers change their password in settings](https://github.com/Kuldeeep18/LeadOrbit/pull/1029) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Check names after a dotted module import](https://github.com/NAMAN-VERMA-02/wirecheck/pull/537) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
 | **[wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)**<br/><sub>Catches what AI coding agents get wrong in Python repos: made-up methods…</sub> | [Report await on a function that is not async](https://github.com/NAMAN-VERMA-02/wirecheck/pull/535) | Merged<br/><sub>1&nbsp;Jan&nbsp;2027</sub> |
