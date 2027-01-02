@@ -182,7 +182,11 @@ cruise today · 11-week streak · 2,806 contributions
 
 </div>
 
-## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 06 — GITBUDDY
+
+[![GitBuddy rank](https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev)](https://gitbuddy-project.vercel.app/leaderboard)
+
+## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **38 merged** across 21 projects · 5 in review
@@ -242,7 +246,7 @@ cruise today · 11-week streak · 2,806 contributions
 </details>
 <!-- open-source:end -->
 
-## ⚇ 07 — COLLABORATIVE PROJECTS
+## ⚇ 08 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
