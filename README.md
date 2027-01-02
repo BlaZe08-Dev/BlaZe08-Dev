@@ -126,33 +126,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 
 <sub>TOOLS AND TECHNOLOGIES I'VE WORKED WITH THROUGH PROJECTS AND PRACTICE</sub>
 
-<table>
-<tr>
-<td width="45%" align="center" valign="middle">
-
-<strong>01 / LANGUAGES</strong><br/>
-<sub>Core programming</sub>
-
-<p><img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,bash,html,css&theme=dark&perline=5" width="260" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML and CSS" /></p>
-
-<strong>02 / APPLICATIONS</strong><br/>
-<sub>Web, mobile and backend</sub>
-
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase,supabase&theme=dark&perline=5" width="260" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter, Firebase and Supabase" /></p>
-
-<strong>03 / SYSTEMS & TOOLS</strong><br/>
-<sub>Data, testing and workflow</sub>
-
-<p><img src="https://skillicons.dev/icons?i=postgres,docker,linux,git,github,githubactions,vercel,vscode,sklearn,vitest&theme=dark&perline=5" width="260" alt="PostgreSQL, Docker, Linux, Git, GitHub, GitHub Actions, Vercel, VS Code, scikit-learn and Vitest" /></p>
-
-</td>
-<td width="55%" align="center" valign="middle">
-
-<a href="https://gitbuddy-project.vercel.app/leaderboard"><img src="https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev" width="480" alt="My GitBuddy card with my current rank, Pulse score, pull requests, commits and badges" /></a>
-
-</td>
-</tr>
-</table>
+<img src="assets/toolchain.svg" width="59%" align="top" alt="My toolchain drawn as a keyboard. Languages: Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML, CSS; Applications: React, Next.js, Vite, Tailwind, Node.js, Flask, FastAPI, Flutter, Firebase, Supabase; Systems: Postgres, Docker, Linux, Git, GitHub, Actions, Vercel, VS Code, scikit-learn, Vitest" /> <a href="https://gitbuddy-project.vercel.app/leaderboard"><img src="https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev" width="40%" align="top" alt="My GitBuddy card with my current rank, Pulse score, pull requests, commits and badges" /></a>
 
 <code>GO</code> <code>PYTHON</code> <code>RUST</code> <code>FULL-STACK</code> <code>POSTGRESQL</code> <code>LINUX</code> <code>GIT</code>
 
