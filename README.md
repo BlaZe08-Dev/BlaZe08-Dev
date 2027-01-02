@@ -126,43 +126,7 @@ My best solo work. [MiniCloud](#-01--the-core-system), my main project, has its 
 
 <sub>TOOLS AND TECHNOLOGIES I'VE WORKED WITH THROUGH PROJECTS AND PRACTICE</sub>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-<strong>01 / LANGUAGES</strong>
-
-<sub>Core programming</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=go,python,ts,js,rust,dart,c,html,css&theme=dark&perline=3" alt="Go, Python, TypeScript, JavaScript, Rust, Dart, C, HTML and CSS" />
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<strong>02 / APPLICATIONS</strong>
-
-<sub>Web, mobile and backend</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,flask,fastapi,flutter,firebase&theme=dark&perline=3" alt="React, Next.js, Vite, Tailwind CSS, Node.js, Flask, FastAPI, Flutter and Firebase" />
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<strong>03 / SYSTEMS & TOOLS</strong>
-
-<sub>Data and workflow</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,linux,git,github,githubactions,vercel,vscode&theme=dark&perline=3" alt="PostgreSQL, Supabase, Docker, Linux, Git, GitHub, GitHub Actions, Vercel and VS Code" />
-
-</td>
-</tr>
-</table>
+<img src="assets/toolchain.svg" width="59%" align="top" alt="My toolchain drawn as a keyboard. Languages: Go, Python, TypeScript, JavaScript, Rust, Dart, C, Bash, HTML, CSS; Applications: React, Next.js, Vite, Tailwind, Node.js, Flask, FastAPI, Flutter, Firebase, Supabase; Systems: Postgres, Docker, Linux, Git, GitHub, Actions, Vercel, VS Code, scikit-learn, Vitest" /> <a href="https://gitbuddy-project.vercel.app/leaderboard"><img src="https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev" width="40%" align="top" alt="My GitBuddy card with my current rank, Pulse score, pull requests, commits and badges" /></a>
 
 <code>GO</code> <code>PYTHON</code> <code>RUST</code> <code>FULL-STACK</code> <code>POSTGRESQL</code> <code>LINUX</code> <code>GIT</code>
 
@@ -182,11 +146,7 @@ cruise today · 11-week streak · 2,806 contributions
 
 </div>
 
-## ⎇ 06 — GITBUDDY
-
-[![GitBuddy rank](https://gitbuddy-project.vercel.app/api/card?user=BlaZe08-Dev)](https://gitbuddy-project.vercel.app/leaderboard)
-
-## ⎇ 07 — OPEN SOURCE CONTRIBUTIONS
+## ⎇ 06 — OPEN SOURCE CONTRIBUTIONS
 
 <!-- open-source:start -->
 **38 merged** across 21 projects · 5 in review
@@ -246,7 +206,7 @@ cruise today · 11-week streak · 2,806 contributions
 </details>
 <!-- open-source:end -->
 
-## ⚇ 08 — COLLABORATIVE PROJECTS
+## ⚇ 07 — COLLABORATIVE PROJECTS
 
 Built with teammates. My part is counted from each repository's commits and merged pull requests.
 
