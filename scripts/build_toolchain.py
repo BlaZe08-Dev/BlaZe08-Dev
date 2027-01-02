@@ -8,8 +8,8 @@ Each group fills two rows of keys, and the keys resize to fit.
 Tool names use JetBrains Mono (SIL Open Font License). Its letter shapes are in
 assets/toolchain/font.json, so nobody needs the font installed to see it.
 """
-import base64
 import json
+import re
 from html import escape
 from pathlib import Path
 
@@ -48,8 +48,19 @@ def key(x, y, width, top, side):
 
 
 def icon(name, x, y, size):
-    data = base64.b64encode((ICONS / f"{name}.svg").read_bytes()).decode()
-    return f'<image href="data:image/svg+xml;base64,{data}" x="{x:.1f}" y="{y}" width="{size}" height="{size}"/>'
+    """Place the icon's own shapes, with its ids renamed so icons can't clash."""
+    svg = (ICONS / f"{name}.svg").read_text(encoding="utf-8")
+    svg = svg[svg.index("<svg"):].strip()
+    for old in set(re.findall(r'\bid="([^"]+)"', svg)):
+        new = f"{name}-{old}"
+        svg = (svg.replace(f'id="{old}"', f'id="{new}"').replace(f"url(#{old})", f"url(#{new})")
+               .replace(f'href="#{old}"', f'href="#{new}"'))
+    head, body = svg.split(">", 1)
+    box = re.search(r'viewBox="([^"]+)"', head)
+    view = box.group(1) if box else "0 0 256 256"
+    fill = re.search(r'\bfill="([^"]+)"', head)
+    return (f'<svg xmlns:xlink="http://www.w3.org/1999/xlink" x="{x:.1f}" y="{y}" width="{size}" height="{size}" '
+            f'viewBox="{view}" fill="{fill.group(1) if fill else "#000"}">{body}')
 
 
 def name_shape(text, centre, baseline, room):
